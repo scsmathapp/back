@@ -1,0 +1,1476 @@
+[
+	{
+		"slug": "almaty",
+		"name": "Almaty",
+		"lat": 43.25,
+		"lon": 76.9167,
+		"tz": "Asia/Almaty",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "amsterdam",
+		"name": "amsterdam",
+		"lat": 52.37,
+		"lon": 4.9,
+		"tz": "Europe/Amsterdam",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "ankara",
+		"name": "Ankara",
+		"lat": 39.9167,
+		"lon": 32.85,
+		"tz": "Europe/Istanbul",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "bad_hersfeld",
+		"name": "bad_hersfeld",
+		"lat": 50.87,
+		"lon": 9.71,
+		"tz": "Europe/Berlin",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "barcelona",
+		"name": "Barcelona",
+		"lat": 41.3833,
+		"lon": 2.1833,
+		"tz": "Europe/Madrid",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "barnaul",
+		"name": "Barnaul",
+		"lat": 53.35,
+		"lon": 83.7833,
+		"tz": "Asia/Barnaul",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "bogota",
+		"name": "Bogota",
+		"lat": 4.6,
+		"lon": -74.0833,
+		"tz": "America/Bogota",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "budapest",
+		"name": "Budapest",
+		"lat": 47.5,
+		"lon": 19.05,
+		"tz": "Europe/Budapest",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "buffalo",
+		"name": "Buffalo",
+		"lat": 42.8833,
+		"lon": -78.8833,
+		"tz": "America/New_York",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "byronbay",
+		"name": "Byron Bay",
+		"lat": -28.6333,
+		"lon": 153.6167,
+		"tz": "Australia/Sydney",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "caracas",
+		"name": "Caracas",
+		"lat": 10.5,
+		"lon": -66.9,
+		"tz": "America/Caracas",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "chelyabinsk",
+		"name": "Chelyabinsk",
+		"lat": 55.1667,
+		"lon": 61.4,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "chiangmai",
+		"name": "ChiangMai",
+		"lat": 19.6667,
+		"lon": 100.1167,
+		"tz": "Asia/Bangkok",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "chisinau",
+		"name": "chisinau",
+		"lat": 47.01,
+		"lon": 28.86,
+		"tz": "Europe/Chisinau",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "delhi",
+		"name": "Delhi",
+		"lat": 28.6167,
+		"lon": 77.2167,
+		"tz": "Asia/Kolkata",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "derbent",
+		"name": "derbent",
+		"lat": 42.06,
+		"lon": 48.29,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "dnepropetrovsk",
+		"name": "Dnepropetrovsk",
+		"lat": 48.4667,
+		"lon": 35.05,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "donetsk",
+		"name": "Donetsk",
+		"lat": 48,
+		"lon": 37.8,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "dublin",
+		"name": "dublin",
+		"lat": 53.35,
+		"lon": -6.26,
+		"tz": "Europe/Dublin",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "guadalajara",
+		"name": "Guadalajara",
+		"lat": 20.6667,
+		"lon": -103.35,
+		"tz": "America/Mexico_City",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "haifa",
+		"name": "Haifa",
+		"lat": 32.8167,
+		"lon": 35,
+		"tz": "Asia/Jerusalem",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "heilbronn",
+		"name": "heilbronn",
+		"lat": 49.14,
+		"lon": 9.22,
+		"tz": "Europe/Berlin",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "helsinki",
+		"name": "helsinki",
+		"lat": 60.17,
+		"lon": 24.94,
+		"tz": "Europe/Helsinki",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "herson",
+		"name": "Herson",
+		"lat": 46.6333,
+		"lon": 32.6167,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "honolulu",
+		"name": "Honolulu",
+		"lat": 21.3167,
+		"lon": -157.85,
+		"tz": "Pacific/Honolulu",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "istanbul",
+		"name": "Istanbul",
+		"lat": 41.0167,
+		"lon": 28.9667,
+		"tz": "Europe/Istanbul",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "izhevsk",
+		"name": "izhevsk",
+		"lat": 56.85,
+		"lon": 53.2,
+		"tz": "Europe/Samara",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "johannesburg",
+		"name": "Johannesburg",
+		"lat": -26.2,
+		"lon": 28.05,
+		"tz": "Africa/Johannesburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "kaluga",
+		"name": "kaluga",
+		"lat": 54.51,
+		"lon": 36.26,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "kazan",
+		"name": "Kazan",
+		"lat": 55.7833,
+		"lon": 49.1167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "khabarovsk",
+		"name": "Khabarovsk",
+		"lat": 48.4833,
+		"lon": 135.0833,
+		"tz": "Asia/Vladivostok",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "khanty-mansiysk",
+		"name": "Khanty Mansiysk",
+		"lat": 61,
+		"lon": 69.0167,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "kharkiv",
+		"name": "Kharkiv",
+		"lat": 50,
+		"lon": 36.2333,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "kingisepp",
+		"name": "kingisepp",
+		"lat": 59.37,
+		"lon": 28.61,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			541
+		]
+	},
+	{
+		"slug": "kostroma",
+		"name": "kostroma",
+		"lat": 57.77,
+		"lon": 40.93,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "krasnodar",
+		"name": "Krasnodar",
+		"lat": 45.0333,
+		"lon": 38.9833,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "krasnoyarsk",
+		"name": "Krasnoyarsk",
+		"lat": 56.0167,
+		"lon": 92.9667,
+		"tz": "Asia/Krasnoyarsk",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "kuala_lumpur",
+		"name": "Kuala Lumpur",
+		"lat": 3.15,
+		"lon": 101.7,
+		"tz": "Asia/Kuala_Lumpur",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "kyiv",
+		"name": "Kyiv",
+		"lat": 50.4333,
+		"lon": 30.5167,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "lima",
+		"name": "Lima",
+		"lat": -12.05,
+		"lon": -77.0333,
+		"tz": "America/Lima",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "linkoeping",
+		"name": "linkoeping",
+		"lat": 58.41,
+		"lon": 15.62,
+		"tz": "Europe/Stockholm",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "lisbon",
+		"name": "lisbon",
+		"lat": 38.72,
+		"lon": -9.14,
+		"tz": "Europe/Lisbon",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "london",
+		"name": "UK",
+		"lat": 51.5,
+		"lon": -0.1333,
+		"tz": "Europe/London",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "luhansk",
+		"name": "Luhansk",
+		"lat": 48.5667,
+		"lon": 39.3,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "luxembourg",
+		"name": "Luxembourg",
+		"lat": 49.6167,
+		"lon": 6.1333,
+		"tz": "Europe/Luxembourg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "lviv",
+		"name": "Lviv",
+		"lat": 49.85,
+		"lon": 24.0333,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "maalot_tarshiha",
+		"name": "Maalot Tarshiha",
+		"lat": 33.0167,
+		"lon": 35.2667,
+		"tz": "Asia/Jerusalem",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "manila",
+		"name": "Manila",
+		"lat": 14.5833,
+		"lon": 120.9833,
+		"tz": "Asia/Manila",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "merida",
+		"name": "Merida",
+		"lat": 20.9667,
+		"lon": -89.6167,
+		"tz": "America/Merida",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "mexico_city",
+		"name": "Mexico",
+		"lat": 19.4167,
+		"lon": -99.1333,
+		"tz": "America/Mexico_City",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "miami",
+		"name": "Miami",
+		"lat": 25.7667,
+		"lon": -80.2,
+		"tz": "America/New_York",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "milan",
+		"name": "Milan",
+		"lat": 45.4667,
+		"lon": 9.1833,
+		"tz": "Europe/Rome",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "minsk",
+		"name": "Minsk",
+		"lat": 53.9,
+		"lon": 27.55,
+		"tz": "Europe/Minsk",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "morelia",
+		"name": "Morelia",
+		"lat": 19.7,
+		"lon": -101.1833,
+		"tz": "America/Mexico_City",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "moscow",
+		"name": "Moscow",
+		"lat": 55.75,
+		"lon": 37.6167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "nabadwip",
+		"name": "Nabadwip",
+		"lat": 23.4,
+		"lon": 88.3667,
+		"tz": "Asia/Kolkata",
+		"gaurabdas": [
+			540,
+			541
+		],
+		"master": true
+	},
+	{
+		"slug": "navadvip",
+		"name": "navadvip",
+		"lat": 23.41,
+		"lon": 88.37,
+		"tz": "Asia/Kolkata",
+		"gaurabdas": [
+			538,
+			539
+		],
+		"master": true
+	},
+	{
+		"slug": "new_york",
+		"name": "New York",
+		"lat": 40.7167,
+		"lon": -74.0167,
+		"tz": "America/New_York",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "nizhny_novgorod",
+		"name": "Nizhny Novgorod",
+		"lat": 56.3333,
+		"lon": 44.0167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "novgorod_the_great",
+		"name": "Novgorod The Great",
+		"lat": 58.5167,
+		"lon": 31.2833,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "novosibirsk",
+		"name": "Novosibirsk",
+		"lat": 55.0333,
+		"lon": 82.9167,
+		"tz": "Asia/Novosibirsk",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "odessa",
+		"name": "Odessa",
+		"lat": 46.4833,
+		"lon": 30.7333,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "omsk",
+		"name": "Omsk",
+		"lat": 54.9833,
+		"lon": 73.3667,
+		"tz": "Asia/Omsk",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "orenburg",
+		"name": "Orenburg",
+		"lat": 51.7667,
+		"lon": 55.1,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "orsk",
+		"name": "orsk",
+		"lat": 51.23,
+		"lon": 58.47,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "oslo",
+		"name": "oslo",
+		"lat": 59.91,
+		"lon": 10.75,
+		"tz": "Europe/Oslo",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "paernu",
+		"name": "paernu",
+		"lat": 58.39,
+		"lon": 24.5,
+		"tz": "Europe/Tallinn",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "perm",
+		"name": "Perm",
+		"lat": 58.0167,
+		"lon": 56.25,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "petropavl",
+		"name": "petropavl",
+		"lat": 54.87,
+		"lon": 69.15,
+		"tz": "Asia/Almaty",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "petropavlovsk_kamchatsky",
+		"name": "petropavlovsk_kamchatsky",
+		"lat": 53.02,
+		"lon": 158.65,
+		"tz": "Asia/Kamchatka",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "petrozavodsk",
+		"name": "petrozavodsk",
+		"lat": 61.79,
+		"lon": 34.35,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "port_luis",
+		"name": "Mauritius",
+		"lat": -20.1667,
+		"lon": 57.5,
+		"tz": "Indian/Mauritius",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "prague",
+		"name": "Prague",
+		"lat": 50.0833,
+		"lon": 14.4167,
+		"tz": "Europe/Prague",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "quito",
+		"name": "Quito",
+		"lat": -0.2333,
+		"lon": -78.5167,
+		"tz": "America/Guayaquil",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "riga",
+		"name": "Riga",
+		"lat": 56.95,
+		"lon": 24.1,
+		"tz": "Europe/Riga",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "rome",
+		"name": "Rome",
+		"lat": 41.9,
+		"lon": 12.4833,
+		"tz": "Europe/Rome",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "rostov_on_don",
+		"name": "Rostov-on-Don",
+		"lat": 47.2167,
+		"lon": 39.7,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "saint_petersburg",
+		"name": "Saint Petersburg",
+		"lat": 59.9333,
+		"lon": 30.3167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "salt_lake_city",
+		"name": "Salt Lake City",
+		"lat": 40.7667,
+		"lon": -111.8833,
+		"tz": "America/Denver",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "samara",
+		"name": "Samara",
+		"lat": 53.2,
+		"lon": 50.1167,
+		"tz": "Europe/Samara",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "san_francisco",
+		"name": "san_francisco",
+		"lat": 37.77,
+		"lon": -122.42,
+		"tz": "America/Los_Angeles",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "san_luis_potosi",
+		"name": "San Luis Potosi",
+		"lat": 22.15,
+		"lon": -100.9833,
+		"tz": "America/Mexico_City",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "san_paulo",
+		"name": "Sau Paulo",
+		"lat": -23.55,
+		"lon": -46.6333,
+		"tz": "America/Sao_Paulo",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "saratov",
+		"name": "saratov",
+		"lat": 51.53,
+		"lon": 46.03,
+		"tz": "Europe/Saratov",
+		"gaurabdas": [
+			540,
+			541
+		]
+	},
+	{
+		"slug": "shenzhen",
+		"name": "Shenzhen",
+		"lat": 22.55,
+		"lon": 114.05,
+		"tz": "Asia/Shanghai",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "simferopol",
+		"name": "Simferopol",
+		"lat": 44.95,
+		"lon": 34.1,
+		"tz": "Europe/Simferopol",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "singapore",
+		"name": "Singapore",
+		"lat": 1.2833,
+		"lon": 103.85,
+		"tz": "Asia/Singapore",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "smolensk",
+		"name": "Smolensk",
+		"lat": 54.7833,
+		"lon": 32.05,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "sochi",
+		"name": "Sochi",
+		"lat": 43.5833,
+		"lon": 39.7167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "soquel",
+		"name": "Soquel",
+		"lat": 36.9833,
+		"lon": -121.95,
+		"tz": "America/Los_Angeles",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "stavropol",
+		"name": "Stavropol",
+		"lat": 45.05,
+		"lon": 41.9667,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "sukhum",
+		"name": "Sukhum",
+		"lat": 43,
+		"lon": 41.0167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "surgut",
+		"name": "Surgut",
+		"lat": 61.25,
+		"lon": 73.4,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "sydney",
+		"name": "Sydney",
+		"lat": -28.4167,
+		"lon": 153.3333,
+		"tz": "Australia/Sydney",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "tambov",
+		"name": "tambov",
+		"lat": 52.72,
+		"lon": 41.45,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "tampere",
+		"name": "tampere",
+		"lat": 61.5,
+		"lon": 23.76,
+		"tz": "Europe/Helsinki",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "tijuana",
+		"name": "Tijuana",
+		"lat": 32.5333,
+		"lon": -117.0333,
+		"tz": "America/Tijuana",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "timmins",
+		"name": "Timmins",
+		"lat": 48.4833,
+		"lon": -81.3333,
+		"tz": "America/Toronto",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "tolyatti",
+		"name": "Tolyatti",
+		"lat": 53.5167,
+		"lon": 49.4,
+		"tz": "Europe/Samara",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "tomsk",
+		"name": "Tomsk",
+		"lat": 56.4833,
+		"lon": 84.95,
+		"tz": "Asia/Novosibirsk",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "tuapse",
+		"name": "tuapse",
+		"lat": 44.1,
+		"lon": 39.08,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "ufa",
+		"name": "Ufa",
+		"lat": 54.7333,
+		"lon": 55.95,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "vancouver",
+		"name": "Vancouver",
+		"lat": 49.2833,
+		"lon": -123.1167,
+		"tz": "America/Vancouver",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "veracruz",
+		"name": "Veracruz",
+		"lat": 19.2,
+		"lon": -96.1333,
+		"tz": "America/Mexico_City",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "vinnitsa",
+		"name": "Vinnitsa",
+		"lat": 49.85,
+		"lon": 37.7167,
+		"tz": "Europe/Kiev",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "vladivostok",
+		"name": "Vladivostok",
+		"lat": 43.1167,
+		"lon": 131.8833,
+		"tz": "Asia/Vladivostok",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "volgograd",
+		"name": "Volgograd",
+		"lat": 48.7167,
+		"lon": 44.5167,
+		"tz": "Europe/Volgograd",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "voronezh",
+		"name": "Voronezh",
+		"lat": 51.65,
+		"lon": 39.2167,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "vrindavan",
+		"name": "vrindavan",
+		"lat": 27.58,
+		"lon": 77.7,
+		"tz": "Asia/Kolkata",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "wroclaw",
+		"name": "Wroclaw",
+		"lat": 51.1167,
+		"lon": 17.0333,
+		"tz": "Europe/Warsaw",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "yaroslavl",
+		"name": "Yaroslavl",
+		"lat": 57.6333,
+		"lon": 39.9,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "yekaterinburg",
+		"name": "Yekaterinburg",
+		"lat": 56.8333,
+		"lon": 60.6,
+		"tz": "Asia/Yekaterinburg",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "yoshkar_ola",
+		"name": "Yoshkar Ola",
+		"lat": 56.6333,
+		"lon": 47.8833,
+		"tz": "Europe/Moscow",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "yuzhno_sakhalinsk",
+		"name": "Yuzhno-Sakhalinsk",
+		"lat": 46.9667,
+		"lon": 142.7333,
+		"tz": "Asia/Sakhalin",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"slug": "zaporizhia",
+		"name": "Zaporizhia",
+		"lat": 47.8333,
+		"lon": 35.1333,
+		"tz": "Europe/Zaporozhye",
+		"gaurabdas": [
+			538,
+			539,
+			540,
+			541
+		]
+	}
+]

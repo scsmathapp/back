@@ -1,0 +1,3668 @@
+[
+	{
+		"id": "E001",
+		"en": "Anandotsav of Sri Jagannath Mishra.",
+		"ru": "Анандотсав Шри Джаганнатха Мишры.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E002",
+		"en": "Last gathering of the week-long yearly meeting at Sri Chaitanya Saraswat Math and yearly festival.",
+		"ru": "Последний день ежегодного недельного фестиваля в Шри Чайтанья Сарасват Матхе.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E003",
+		"en": "Start of year 542 Gaurabda.",
+		"ru": "Начало 540 года Гаурабда эры.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"template": "Start of year {n} Gaurabda.",
+		"countBase": {
+			"year": 2027,
+			"n": 542
+		},
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E004",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Sharan Shanta Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Шарана Шанты Махараджа.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E005",
+		"en": "Festival at the appearance place of Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj, Sripat Hapaniya: grand appearance of the Holy Deities of Sripat Hapaniya, Sri Sri Guru Gauranga Radha Gopinath Jiu at Sri Chaitanya Saraswat Ashram.",
+		"ru": "Фестиваль в Шрипат Хапании, месте Явления Шрилы Бхакти Ракшака Шридхара Дев-Госвами Махараджа: священный день явления Божеств Шри Шри Гауранга Радха Гопинатх джиу в Шрипат Хапании, Шри Чайтанья Сарасват Ашрам.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E006",
+		"en": "Pancham Dol.",
+		"ru": "Панчама Дол.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E007",
+		"en": "Appearance of Srila Srivas Pandit.",
+		"ru": "День явления Шриваса Пандита.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E008",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Vigraha Bhiksu Goswami Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Виграха Бхикшу Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E009",
+		"en": "Disappearance of Srila Govinda Ghosh Thakur.",
+		"ru": "День ухода Шрилы Говинды Гхоша Тхакура.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E010",
+		"en": "Disappearance of Sripad Satyendrachandra Bhattacharya Mahoday.",
+		"ru": "День ухода Шрипада Сатьендрачандры Бхаттачарьи Маходоя.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E011",
+		"en": "Festival in honour of Sriman Mahaprabhu's auspicious arrival at Varaha Nagar.",
+		"ru": "Фестиваль в честь дня прибытия Шримана Махапрабху в Вараханагар.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E012",
+		"en": "Appearance of Sripad Ramanuja Acharya and Tridandi Swami Srimad Bhakti Hriday Bon Maharaj.",
+		"ru": "День явления Шрипада Рамануджи Ачарьи и Триданди Свами Шримад Бхакти Хридой Бон Махараджа.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"shiftedWhen": [
+			"2025-04-03 → Vishnu Gaura Shashthi (because tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E013",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Vilas Tirtha Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Вилас Тиртхи Махараджа.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E014",
+		"en": "Appearance at noon of Sri Ramachandra.",
+		"ru": "Пост до полудня.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"notes": [
+			"Fast until noon"
+		],
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E015",
+		"en": "Sri Rama Navami.",
+		"ru": "Шри Рама Навами.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"notes": [
+			"Fast until noon"
+		],
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E016",
+		"en": "Festival in honour of the disappearance of Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+		"ru": "Фестиваль в честь дня ухода Ом Вишнупады Парамахамсы Паривраджакачарья-варьи Аштоттара-шата-шри Шрилы Бхакти Сундара Говинды Дев-Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E017",
+		"en": "Appearance of Srila Vamshi Vadanananda Thakur and Srila Shyamananda Prabhu.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E018",
+		"en": "Rasa Yatra of Sri Balaram.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E019",
+		"en": "Vasanta Rasa of Sri Krishna.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vishnu",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E020",
+		"en": "Disappearance of Sripad Krishnadas Babaji Maharaj.",
+		"ru": "День ухода Шрипада Кришнадаса Бабаджи Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E021",
+		"en": "Disappearance of Srila Abhiram Thakur.",
+		"ru": "День ухода Шрилы Абхирама Тхакура.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E022",
+		"en": "Disappearance of Srila Vrindavan Das Thakur.",
+		"ru": "День ухода Шрилы Вриндавана даса Тхакура.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E023",
+		"en": "Disappearance of Sriyukta Saurindranath Bhakti Varidhi Prabhu.",
+		"ru": "День ухода Шрикюкты Сауриндранатха Бхакти Варидхи Прабху.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E024",
+		"en": "Disappearance festival of Sri Chaitanya Saraswat Math Acharya and Sevaite Srila Bhakti Nirmal Acharya Maharaj.",
+		"ru": "День ухода Шрилы Бхакти Нирмала Ачарьи Махараджа (поскольку чатурдаши титхи короткий (кшая)).",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"shiftedWhen": [
+			"2025-04-27 → Madhusudan Krishna Amavasya (because chaturdashi tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540
+		]
+	},
+	{
+		"id": "E025",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj.",
+		"ru": "День ухода Триданди Свами Шрилы Бхакти Нирмала Ачарьи Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E026",
+		"en": "Appearance of Srila Gadadhar Pandit.",
+		"ru": "День явления Шрилы Гададхара Пандита.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E027",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Aloka Paramahamsa Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Алоки Парамахамсы Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E028",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Vichar Jajavar Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Вичара Джаджавара Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E029",
+		"en": "Beginning of 21 days Chandan Yatra of Sri Sri Jagannathdev.",
+		"ru": "Начало 21‑дневной Чандан Ятры Шри Шри Джаганнатхадева.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E030",
+		"en": "Aksaya Tritiya: a good day to start some works.",
+		"ru": "Акшая Трития: удачный день для начала нового дела.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"shiftedWhen": [
+			"2024-05-11 → Madhusudan Gaura Chaturthi (because tritiya tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E031",
+		"en": "Appearance of Sripad Shankar Acharya.",
+		"ru": "День явления Шрипада Шанкарачарьи.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E032",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Vilas Gabhastinemi Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Вилас Габхастинеми Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E033",
+		"en": "Jahnu Saptami.",
+		"ru": "Джахну Саптами.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E034",
+		"en": "Sri Jahnavi Puja (Sri Ganga Puja).",
+		"ru": "Шри Джахнави пуджа (Шри Ганга пуджа).",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E035",
+		"en": "Appearance of Sri Nityananda-shakti, Sri Jahnava Devi, and Sri Rama-shakti, Sri Sita Devi.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E036",
+		"en": "Appearance of Srila Bhakti Sudhir Goswami Maharaj.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540
+		]
+	},
+	{
+		"id": "E037",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Sudhir Goswami Maharaj.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E038",
+		"en": "Full fast until after sunset, then no grains (anukalpa).",
+		"ru": "Пост до заката, затем экадашный прасад (анукалпа).",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E039",
+		"en": "Sri Nrisimha Chaturdashi: appearance day of Sri Nrisimhadev.",
+		"ru": "Шри Нрисимха Чатурдаши: явление Шри Нрисимхадева.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E040",
+		"en": "Appearance of Srila Srinivas Acharya.",
+		"ru": "Паран 05:02 — 09:23.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E041",
+		"en": "Buddha Purnima: appearance day of Lord Buddha.",
+		"ru": "День явления Шрилы Шриниваса Ачарьи.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E042",
+		"en": "Disappearance of Srila Parameshvari Das Thakur.",
+		"ru": "День ухода Шрилы Парамешвари даса Тхакура.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E043",
+		"en": "Sri Krishna's Phul Dol and Salila Bihar.",
+		"ru": "Будда Пурнима: Явление Господа Будды.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E044",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Saranga Goswami Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Саранги Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Krishna",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E045",
+		"en": "Disappearance of Srila Ramananda Ray.",
+		"ru": "День ухода Шрилы Рамананды Рая.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E046",
+		"en": "Disappearance of Sripad Santosh Krishna Das Adhikari Prabhu.",
+		"ru": "День ухода Шрипада Сантоша Кришнадаса Адхикари Прабху.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E047",
+		"en": "Appearance of Srila Vrindavan Das Thakur.",
+		"ru": "День явления Шрилы Вриндавана даса Тхакура.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E048",
+		"en": "Sree Chaitanya Saraswata Krishnanushilana Sangha, Dum Dum Park, Kolkata: Sri Sri Guru Gauranga Radha Madan Mohan Jiu's installation day festival.",
+		"ru": "Шри Чайтанья Сарасвата Кришнанушилана Санга, Дам Дам Парк, Калькутта: Фестиваль, посвящённый установлению Божеств Шри Шри Гуру Гауранги Радха Мадана Мохан Джиу.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E049",
+		"en": "Disappearance of Srila Bhakti Gaurava Giri Maharaj (Sripad Paramananda Vidyaratna Prabhu).",
+		"ru": "День ухода Шрилы Бхакти Гауравы Гири Махараджа (Шрипада Парамананды Видьяратны Прабху).",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E050",
+		"en": "Appearance of Sri Ganga Mata Goswamini.",
+		"ru": "День ухода Шрилы Баладева Видьябхушана Прабху.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E051",
+		"en": "Dashahara.",
+		"ru": "Дашахара Шри Ганга Пуджа.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E052",
+		"en": "Disappearance of Srila Baladev Vidyabhushan Prabhu.",
+		"ru": "День явления Шрипада Бхакти Виджая Нрисимхи Махараджа",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E053",
+		"en": "Sri Ganga Puja.",
+		"ru": "День явления Шри Гангаматы Госвамини.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E054",
+		"en": "Grand festival of Srila Raghunath Das Goswami at Sripat Panihati.",
+		"ru": "Большой фестиваль Шрилы Рагхунатха Даса Госвами в Шрипат Панихати.",
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E055",
+		"en": "Disappearance of Srila Mukunda Datta and Srila Sridhar Pandit.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E056",
+		"en": "Snan Yatra (bathing) of Sri Jagannathdev.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Trivikram",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E057",
+		"en": "Disappearance of Srila Shyamananda Prabhu and Sripad Rishabdev Das Adhikari.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Krishna",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E058",
+		"en": "Disappearance of Sri Gaurahari Bhakti Sampad Prabhu.",
+		"ru": "День ухода Шри Гаурахари Бхакти Сампада Прабху.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Krishna",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"shiftedWhen": [
+			"2024-06-24 → Vaman Krishna Tritiya (because dvitiya tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E059",
+		"en": "Appearance of Srila Vakreshvar Pandit.",
+		"ru": "День явления Шрилы Вакрешвара Пандита.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E060",
+		"en": "Disappearance of Sriyukta Rama Devi.",
+		"ru": "День ухода Шриюкты Рамы Деви.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Krishna",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E061",
+		"en": "Disappearance of Srila Gadadhar Pandit and Srila Sachchidananda Bhakti Vinod Thakur.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E062",
+		"en": "Gundicha Marjan: cleaning at the Gundicha Temple at Sri Puri Dham, and cleaning of all Temples of the Lord.",
+		"ru": "Гундича Марджана: большая уборка в храме Гундича в Шри Пури Дхаме, уборка во всех храмах Господа.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E063",
+		"en": "Disappearance of Srila Svarup Damodar Goswami Prabhu.",
+		"ru": "День ухода Шрилы Сварупа Дамодара Госвами.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E064",
+		"en": "Ratha Yatra of Sri Jagannathdev.",
+		"ru": "Ратха-ятра Шри Джаганнатхадева.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E065",
+		"en": "Hera Panchami.",
+		"ru": "Хера Панчами.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E066",
+		"en": "Sri Sri Laksmi Vijay in Sri Puri Dham.",
+		"ru": "Шри Шри Лакшми Виджая.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E067",
+		"en": "Disappearance of Sripad Ajita Krishna Brahmachari.",
+		"ru": "День ухода Шрипада Аджиты Кришны Брахмачари.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E068",
+		"en": "Disappearance of Sriyukta Krishnamayi Devi.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E069",
+		"en": "Disappearance of Tridandi Swami Bhakti Kamal Madhusudan Maharaj.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E070",
+		"en": "Punar Yatra of Sri Jagannathdev (Return car festival).",
+		"ru": "Пунар Ятра Шри Джаганнатхадева (фестиваль возвращения колесниц).",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E071",
+		"en": "Appearance of Srila Bhakti Bimal Avadhut Maharaj.",
+		"ru": "День ухода Шрилы Санатаны Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540
+		]
+	},
+	{
+		"id": "E072",
+		"en": "Appearance of Srila Vyasadev.",
+		"ru": "Явление Шрилы Вьясадева.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E073",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Bimal Avadhut Maharaj.",
+		"ru": "День ухода Шрилы Санатаны Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E074",
+		"en": "Beginning of Chaturmasya (when started on Purnima as followed in Sri Chaitanya Saraswat Math).",
+		"ru": "День явления Шрилы Бхакти Бимала Авадхута Махараджа.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E075",
+		"en": "Disappearance of Srila Sanatan Goswami Prabhu.",
+		"ru": "Начало чатурмасьи (когда врата начинается в Пурниму, как принято в ШЧСМ).",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E076",
+		"en": "Sri Guru Purnima.",
+		"ru": "Шри Гуру Пурнима.",
+		"basis": "lunar",
+		"masa": "Vaman",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E077",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Hriday Bon Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Хридой Бон Махараджа.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Krishna",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"half": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E078",
+		"en": "Disappearance of Srila Gopal Bhatta Goswami Prabhu.",
+		"ru": "День ухода Шрилы Гопала Бхатты Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"half": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E079",
+		"en": "Disappearance of Srila Lokanath Goswami Prabhu.",
+		"ru": "День ухода Шрилы Локанатха Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"half": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E080",
+		"en": "Festival in honour of the disappearance of Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
+		"ru": "Праздник в честь ухода Ом Вишнупады Парамахамсы Паривраджакачарья-варьи Аштоттара-шата-шри Шрилы Бхакти Ракшака Шридхара Дев-Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"half": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E081",
+		"en": "Disappearance of Srila Vamshi Das Babaji Maharaj.",
+		"ru": "День ухода Шрилы Вамшидаса Бабаджи Махараджа.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E082",
+		"en": "Appearance of Srila Bhakti Vijay Trivikram Maharaj.",
+		"ru": "День явления Шрилы Бхакти Виджая Тривикрама Махараджа.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540
+		]
+	},
+	{
+		"id": "E083",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Vijay Trivikram Maharaj.",
+		"ru": "День явления Шрилы Бхакти Виджая Тривикрама Махараджа.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E084",
+		"en": "Disappearance of Sripad Ananga Mohan Das Adhikari.",
+		"ru": "День ухода Шрипада Ананга Мохана даса Адхикари.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E085",
+		"en": "Disappearance of Tridandi Swami Bhakti Prasun Bodhayan Maharaj.",
+		"ru": "День ухода Триданди Свами Бхакти Прасун Бодхаяна Махараджа.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E086",
+		"en": "Beginning of Jhulan Yatra of Sri Sri Radha-Govinda and start of the one month festival of Sri Hari Smaran at Nabadwip, Sri Chaitanya Saraswat Math.",
+		"ru": "Начало Джхулан Ятры Шри Шри Радхи-Говинды и начало ежемесячного фестиваля Шри Хари Смараны в Навадвипе, ШЧСМ.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E087",
+		"en": "Disappearance of Srila Rupa Goswami and Srila Gauri Das Pandit Goswami.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E088",
+		"en": "Appearance of Sri Baladev.",
+		"ru": "Явление Шри Баладева..",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"half": 2,
+		"notes": [
+			"Fast until noon"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E089",
+		"en": "End of Jhulan Yatra of Sri Sri Radha-Govinda.",
+		"ru": "Завершение Джхулан Ятры Шри Шри Радхи-Говинды.",
+		"basis": "lunar",
+		"masa": "Sridhar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"half": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E090",
+		"en": "Disappearance of Tridandi Swami Bhakti Vilas Tapasvi Maharaj.",
+		"ru": "День ухода Триданди Свами Бхакти Виласа Тапасви Махараджа.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E091",
+		"en": "Complete fast until midnight, then no grains.",
+		"ru": "Полный пост до полуночи, затем экадашный прасад.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E092",
+		"en": "Sri Sri Krishna Janmashtami.",
+		"ru": "Шри Кришна Джанмаштами.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E093",
+		"en": "Appearance of Vishva-varenya Tridandi Swami Srimad Bhaktivedanta Swami Maharaj Prabhupad.",
+		"ru": "День явления Вишва-варенья Триданди Свами Шримад Бхактиведанты Свами Махараджа Прабхупады.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E094",
+		"en": "Sri Nandotsav.",
+		"ru": "Шри Нандотсав.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E095",
+		"en": "Appearance of Sri Sita Devi, the consort of Sri Advaita Prabhu.",
+		"ru": "День явления Шри Ситы Деви, супруги Шри Адвайты Прабху.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E096",
+		"en": "Appearance of Sri Lalita Devi.",
+		"ru": "Явление Шри Лалиты Деви.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E097",
+		"en": "Sri Lalita Saptami.",
+		"ru": "Шри Лалита Саптами.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E098",
+		"en": "Sri Radhashtami.",
+		"ru": "Шри Радхаштами.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E099",
+		"en": "Srimati Radharani's appearance at noon.",
+		"ru": "Явление Шримати Радхарани в полдень.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"notes": [
+			"Fast until noon"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E100",
+		"en": "Vishnu-shrinkhala-yoga.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E101",
+		"en": "Appearance of Sri Vamanadev.",
+		"ru": "Явление Шри Ваманадева.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E102",
+		"en": "Appearance of Srila Jiva Goswami Prabhu.",
+		"ru": "День явления Шрилы Дживы Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E103",
+		"en": "Appearance of Srila Sachchidananda Bhakti Vinod Thakur.",
+		"ru": "День явления Шрилы Сат-чит-ананды Бхактивинода Тхакура.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E104",
+		"en": "Disappearance of Srila Haridas Thakur.",
+		"ru": "День ухода Шрилы Харидаса Тхакура.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E105",
+		"en": "End of month-long festival at Nabadwip, Sri Chaitanya Saraswat Math.",
+		"ru": "Завершение ежемесячного фестиваля в Навадвипе.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"shiftedWhen": [
+			"2023-09-29 → Padmanabha Krishna Pratipad (because purnima tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E106",
+		"en": "Vishvarup Mahotsav.",
+		"ru": "Вишварупа Махотсав.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E107",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Vilas Tirtha Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Вилас Тиртхи Махараджа.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Krishna",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"shiftedWhen": [
+			"2024-09-20 → Padmanabha Krishna Tritiya (because dvitiya tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E108",
+		"en": "Appearance festival of Sri Chaitanya Saraswat Math Acharya and Sevaite Srila Bhakti Nirmal Acharya Maharaj.",
+		"ru": "День явления Севаите-Ачарьи Шри Чайтанья Сарасват Матха Шрилы Бхакти Нирмала Ачарьи Махараджа.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540
+		]
+	},
+	{
+		"id": "E109",
+		"en": "Appearance festival of Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj.",
+		"ru": "День явления Триданди Свами Шрилы Бхакти Нирмала Ачарьи Махараджа.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E110",
+		"en": "Disappearance of Sriyukta Radharani Devi Chaudurani.",
+		"ru": "День ухода Шриюкты Радхарани Деви Чаудурани.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E111",
+		"en": "Disappearance of Tridandi Swami Sripad Bhakti Dayita Damodar Maharaj.",
+		"ru": "День ухода Триданди Свами Шрипада Бхакти Дайита Дамодара Махараджа.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E112",
+		"en": "Appearance of Sri Madhva Acharya",
+		"ru": "День явления Шрилы Мадхвы Ачарьи.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"shiftedWhen": [
+			"2024-10-13 → Padmanabha Gaura Ekadashi (because tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E113",
+		"en": "Vijay Utsav of Sri Ramachandra.",
+		"ru": "Виджай Утсав Шри Рамачандры.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E114",
+		"en": "Disappearance of Srila Raghunath Das Goswami, Srila Raghunath Bhatta Goswami, and Srila Krishnadas Kaviraj Goswami.",
+		"ru": "День ухода Шрилы Рагхунатха даса Госвами, Шрилы Рагхунатха Бхатты Госвами и Шрилы Кришнадаса Кавираджа Госвами.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E115",
+		"en": "Beginning of Urja Vrata, Damodar Vrata, Kartik Vrata and Niyam-seva Vrata if begun from the purnima day, as followed in Sri Chaitanya Saraswat Math.",
+		"ru": "Начало Урджа враты, Дамодар враты, Картика враты и Нияма-сева враты, если врата начата в Пурниму, как это принято в Шри Чайтанья Сарасват Матхе.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E116",
+		"en": "Disappearance of Srila Murari Gupta.",
+		"ru": "День ухода Шрилы Мурари Гупты.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E117",
+		"en": "Sharadiya Rasa Yatra of Sri Krishna.",
+		"ru": "Шарадия Раса Ятра Шри Кришны.",
+		"basis": "lunar",
+		"masa": "Padmanabha",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E118",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Srirup Puri Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Шрирупа Пури Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E119",
+		"en": "Disappearance of Srila Narottam Das Thakur.",
+		"ru": "День ухода Шрилы Нароттама даса Тхакура.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E120",
+		"en": "Disappearance of Srila Bhakti Vichar Jajavar Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Вичара Джаджавара Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E121",
+		"en": "Bahulashtami.",
+		"ru": "Бахулаштами.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E122",
+		"en": "Manifestation day of Sri Radha Kunda.",
+		"ru": "День явления Шри Радха-кунды.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E123",
+		"en": "Sannyas day of Srila Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+		"ru": "День санньясы Шрилы Бхакти Сундара Говинды Дев-Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E124",
+		"en": "Appearance of Srila Virachandra Prabhu.",
+		"ru": "День явления Шрилы Вирачандры Прабху.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E125",
+		"en": "Disappearance of Sripad Sakhi Charan Das Babaji Maharaj.",
+		"ru": "День ухода Шрипада Сакхичарана даса Бабаджи Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E126",
+		"en": "The grand 132nd appearance day celebration of Sri Chaitanya Saraswat Math's Founder-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
+		"ru": "Большой праздник 132-го дня явления Основателя-Президента-Ачарьи Шри Чайтанья Сарасват Матха, Шрилы Ом Вишнупады Парамахамсы Паривраджакачарья-варьи Аштоттара-шата-Шри Шрилы Бхакти Ракшака Шридхара Дев-Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"template": "The grand {ordinal} appearance day celebration of Sri Chaitanya Saraswat Math's Founder-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
+		"countBase": {
+			"year": 2026,
+			"n": 132
+		},
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E127",
+		"en": "Festival in honour of Sri Gauranga Mahaprabhu's auspicious arrival at Sripat Panihati.",
+		"ru": "Фестиваль в честь прибытия Шри Гауранги Махапрабху в Шрипат Панихати.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E128",
+		"en": "Offering and placing of lamps (or candles) on Vishnu Mandirs.",
+		"ru": "Предложение светильников (или свечей) в Вишну-мандирах.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"days": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E129",
+		"en": "Dipavali.",
+		"ru": "Дипавали.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E130",
+		"en": "Go Puja (cow-worship) and Go Krida (the pleasure of the cows).",
+		"ru": "Го-пуджа (поклонение коровам) и Го-крида (служение коровам).",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E131",
+		"en": "Grand Annakut Mahotsav ('Rice Mountain Festival') at Srila Sridhar Swami Seva Ashram in Sri Govardhan and in the Temple in Sri Gupta Govardhan.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E132",
+		"en": "Sri Govardhan Puja (before 12:37 in Govardhan).",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		],
+		"otherWordings": [
+			"Sri Govardhan Puja (before 18:16).",
+			"Sri Govardhan Puja (before 14:30).",
+			"Sri Govardhan Puja (before 18:55)."
+		]
+	},
+	{
+		"id": "E133",
+		"en": "Bhratri Dvitiya krityam (festival where brothers and sisters honour each other).",
+		"ru": "Бхратри Двития критьям (фестиваль, во время которого братья и сёстры чествуют друг друга).",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E134",
+		"en": "Disappearance of Srila Vasudev Ghosh Thakur.",
+		"ru": "День ухода Шрилы Васудева Гхоша Тхакура.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E135",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Sarvasva Giri Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Сарвасвы Гири Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E136",
+		"en": "Disappearance festival of Vishva-varenya Tridandi Swami Srimad Bhaktivedanta Swami Maharaj Prabhupad.",
+		"ru": "Фестиваль в честь ухода Вишва-варенья Триданди Свами Шримад Бхактиведанты Свами Махараджа Прабхупады.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E137",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Aloka Paramahamsa Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Алоки Парамахамсы Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E138",
+		"en": "Disappearance of Sri Gadadhar Das Goswami, Srila Dhananjay Pandit, and Srila Srinivas Acharya Prabhu.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E139",
+		"en": "Sri Gopashtami, Sri Goshthastami, Go Puja, and Go Gras-dan.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E140",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Dayita Madhav Goswami Maharaj.",
+		"ru": "День ухода Ом Вишнупада Парамахамсы Шри Шрилы Гауракишора даса Бабаджи Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E141",
+		"en": "Disappearance of Om Vishnupad Paramahamsa Sri Srila Gaura Kishor Das Babaji Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Дайита Мадхава Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E142",
+		"en": "Sri Bhishma Panchaka.",
+		"ru": "Шри Бхишма Панчакам.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E143",
+		"en": "Disappearance of Srila Bhugarbha Goswami and Srila Kashishvar Pandit.",
+		"ru": "День ухода Шрилы Бхугарбхи Госвами.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"shiftedWhen": [
+			"2024-11-15 → Damodar Gaura Purnima (because tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E144",
+		"en": "Appearance of Srila Nimbarka Acharya.",
+		"ru": "День ухода Шрилы Сундарананды Тхакура.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E145",
+		"en": "Disappearance of Srila Sundarananda Thakur.",
+		"ru": "День явления Шрилы Нимбарки Ачарьи.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E146",
+		"en": "End of Chaturmasya and Niyama-seva vratas when began from Purnima (as in Sri Chaitanya Saraswat Math).",
+		"ru": "Окончание Чатурмасьи и Нияма-сева врат, если они начинались с пурнимы, как это принято в Шри Чайтанья Сарасват Матхе.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E147",
+		"en": "Installation anniversary of Sri Sri Guru Gauranga Gandharva Rasa Bihari Jiu, Sri Chaitanya Saraswat Math and Mission, Sri Vrindavan.",
+		"ru": "Раса Ятра Шри Кришны.",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E148",
+		"en": "Rasa Yatra of Sri Krishna.",
+		"ru": "День ухода Шрилы Кашишвара Пандита (поскольку чатурдаши титхи короткий (кшая)).",
+		"basis": "lunar",
+		"masa": "Damodar",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E149",
+		"en": "Grand festival for honouring the appearance of Sri Sri Nitai-Chaitanya Jiu at Sri Puri Dham, Sri Chaitanya Saraswat Math.",
+		"ru": "Большой фестиваль в честь явления Шри Шри Нитай-Чайтаньи Джиу в Шри Пури Дхаме, Шри Чайтанья Сарасват Матх.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Krishna",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E150",
+		"en": "Oran Shashthi.",
+		"ru": "Оран Шаштхи.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Krishna",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E151",
+		"en": "Disappearance of Sriyukta Dhananjay Das Prabhu.",
+		"ru": "День ухода Шриюкты Дхананджаи даса Прабху.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Krishna",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E152",
+		"en": "Disappearance of Srila Narahari Sarkar Thakur and Srila Kaliya Krishnadas.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E153",
+		"en": "Disappearance of Srila Saranga Thakur.",
+		"ru": "День ухода Шрилы Шаранги Тхакура.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Krishna",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E154",
+		"en": "Disappearance of Srila Jagabandhu Bhakti Ranjan.",
+		"ru": "День ухода Шрилы Джагабандху Бхакти Ранджана.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E155",
+		"en": "Disappearance of Srila Madhusudan Das Babaji Maharaj.",
+		"ru": "День ухода Шрилы Мадхусудана даса Бабаджи Махараджа.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"shiftedWhen": [
+			"2024-12-09 → Keshava Gaura Navami (because ashtami tithi is short (kshaya))"
+		],
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E156",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Kamal Madhusudan Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Камала Мадхусудана Махараджа.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E157",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Kusum Shraman Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Кусум Шрамана Махараджа.",
+		"basis": "lunar",
+		"masa": "Keshava",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E158",
+		"en": "The grand 98th appearance day celebration of Sri Chaitanya Saraswat Math's Sevaite-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya Sri Srimad Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+		"ru": "Большой праздник 98‑го дня явления Севаите-Президента-Ачарьи Шри Чайтанья Сарасват Матха, Ом Вишнупады Парамахамсы Паривраджакачарьи Шри Шримад Бхакти Сундара Говинды Дев-Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"template": "The grand {ordinal} appearance day celebration of Sri Chaitanya Saraswat Math's Sevaite-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya Sri Srimad Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+		"countBase": {
+			"year": 2026,
+			"n": 98
+		},
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E159",
+		"en": "Festivals at the appearance place of Srila B.S.",
+		"ru": "Фестиваль в местах Явления, детства и юности Шрилы Б.С.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E160",
+		"en": "Govinda Dev-Goswami Maharaj and his youth Pastimes place: Bamunpara and Nandan Ghat.",
+		"ru": "Говинды Дев-Госвами Махараджа: Бамунпаре и Надан Гхатe.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E161",
+		"en": "Disappearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
+		"ru": "Фестиваль в честь ухода основателя Шри Чайтанья Матха и Шри Гаудия Матхов по всему миру, Бхагавана Шри Шрилы Бхактисиддханты Сарасвати Госвами Прабхупады.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E162",
+		"en": "Disappearance of Srila Devananda Pandit and Srimad Bhakti Prakash Aranya Maharaj.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E163",
+		"en": "Disappearance of Sripad Bhakti Bhudev Shrauti Maharaj.",
+		"ru": "День ухода Шрипада Бхакти Бхудев Шраути Махараджа.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E164",
+		"en": "Disappearance of Srila Mahesh Pandit and Srila Uddharan Das Thakur.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Krishna",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E165",
+		"en": "Appearance of Srila Lochan Das Thakur.",
+		"ru": "День явления Шрилы Лочана даса Тхакура.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E166",
+		"en": "Disappearance of Srila Jagadish Pandit.",
+		"ru": "День ухода Шрилы Джагадиша Пандита.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Gaura",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E167",
+		"en": "Disappearance of Srila Jiva Goswami Prabhu.",
+		"ru": "День ухода Шрилы Дживы Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Gaura",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E168",
+		"en": "Appearance of Srila Jagadish Pandit.",
+		"ru": "День явления Шрилы Джагадиша Пандита.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E169",
+		"en": "Disappearance of Sripad Bhakti Sharan Vaisnava Maharaj.",
+		"ru": "День ухода Шрипада Бхакти Шарана Вайшнава Махараджа.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E170",
+		"en": "Pushyabhisheka Yatra of Sri Krishna.",
+		"ru": "Пушьябхишека Ятра Шри Кришны.",
+		"basis": "lunar",
+		"masa": "Narayana",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			540,
+			541
+		]
+	},
+	{
+		"id": "E171",
+		"en": "Appearance of Srila Gopal Bhatta Goswami Prabhu.",
+		"ru": "День явления Шрилы Гопала Бхатты Госвами Прабху.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E172",
+		"en": "Disappearance of Srila Ramachandra Kaviraj.",
+		"ru": "День ухода Шрилы Рамачандры Кавираджа.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E173",
+		"en": "Disappearance of Sripad Yadavendu Bhakti Chandan.",
+		"ru": "День ухода Шрипада Ядавенду Бхакти Чандана.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Krishna",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E174",
+		"en": "Disappearance of Srila Jayadev Goswami.",
+		"ru": "День ухода Шрилы Джаядева Госвами.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Krishna",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E175",
+		"en": "Disappearance of Srila Lochan Das Thakur.",
+		"ru": "День ухода Шрилы Лочана даса Тхакура.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Krishna",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E176",
+		"en": "Disappearance of Sri Haripada Chaudhuri Das Adhikari.",
+		"ru": "День ухода Шри Харипада Чаудхури даса Адхикари.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E177",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Gaurava Vaikhanas Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Гаурава Вайканаса Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E178",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Sharan Shanta Maharaj.",
+		"ru": "День ухода Триданди Свами Шримад Бхакти Шарана Шанты Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E179",
+		"en": "Appearance of Srila Bhakti Pavan Janardan Maharaj.",
+		"ru": "День явления Шрилы Бхакти Павана Джанардана Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			538,
+			539,
+			540
+		]
+	},
+	{
+		"id": "E180",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Pavan Janardan Maharaj.",
+		"ru": "День явления Шрилы Бхакти Павана Джанардана Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			541
+		]
+	},
+	{
+		"id": "E181",
+		"en": "Appearance day of Sri Vishnu Priya Devi.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E182",
+		"en": "Appearance of Srila Pundarik Vidyanidhi, Srila Raghunath Das Goswami, and Srila Raghunandan Thakur.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E183",
+		"en": "Disappearance of Srila Visvanath Chakravarti Thakur, Tridandi Swami Srimad Bhakti Viveka Bharati Maharaj, and Tridandi Swami Srimad Bhakti Svarup Parvat Maharaj.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E184",
+		"en": "Sri Krishna Vasanta Panchami.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E185",
+		"en": "Sri Saraswati Puja.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E186",
+		"en": "Appearance of Mahavishnu Avatar, Sri Advaita Acharya.",
+		"ru": "Явление Аватара Маха-Вишну, Шри Адвайты Ачарьи (поскольку саптами титхи короткий (кшая)).",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Saptami",
+		"tithiNumber": 7,
+		"shiftedWhen": [
+			"2025-02-05 → Madhava Gaura Ashtami (because saptami tithi is short (kshaya))"
+		],
+		"notes": [
+			"Fast until noon."
+		],
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E187",
+		"en": "Disappearance of Sripad Virendra Krishna Prabhu.",
+		"ru": "День ухода Шрипада Вирендры Кришны Прабху.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Ashtami",
+		"tithiNumber": 8,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E188",
+		"en": "Disappearance of Srila Madhva Acharya.",
+		"ru": "День ухода Шрилы Мадхвы Ачарьи.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Navami",
+		"tithiNumber": 9,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E189",
+		"en": "Disappearance of Srila Ramanuja Acharya.",
+		"ru": "День ухода Шрипада Рамануджи Ачарьи.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E190",
+		"en": "Appearance of Lord Varaha.",
+		"ru": "День явления Господа Варахадева.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E191",
+		"en": "Varaha Dvadashi.",
+		"ru": "Вараха Двадаши.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E192",
+		"en": "Appearance of Sri Nityananda Prabhu.",
+		"ru": "Явление Шри Нитьянанды Прабху.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"notes": [
+			"Fast until noon"
+		],
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E193",
+		"en": "Grand festival and installation anniversary of Sri Sri Guru Gaura Nityananda Jiu at Sree Chaitanya Saraswata Krishnanushilana Sangha, Ekachakra Dham.",
+		"ru": "Большой фестиваль в честь годовщины установления Шри Шри Гуру Гауры Нитьянанды Джиу в Шри Чайтанья Сарасвата Кришнанушилана Санге в Экачакра Дхаме.",
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E194",
+		"en": "Appearance of Srila Narottam Das Thakur.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E195",
+		"en": "Sri Krishna's Madhurotsav.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Madhava",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E196",
+		"en": "Disappearance of Tridandi Swami Sripad Bhakti Premik Siddhanti Maharaj.",
+		"ru": "День ухода Триданди Свами Шрипада Бхакти Премика Сиддханти Махараджа.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E197",
+		"en": "Anniversary festival of the installation of Sri Gupta Govardhan Sri Mandir, Sri Govinda Kunda, Nabadwip.",
+		"ru": "Годовщина установления Шри Гупта Говардхана, Шри Мандира, Шри Говинда Кунды в Навадвипе.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E198",
+		"en": "Disappearance of Srila Purushottam Thakur.",
+		"ru": "День ухода Шрилы Пурушоттама Тхакура.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E199",
+		"en": "The 154th divine appearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
+		"ru": "153-й благословенный праздник явления основателя Шри Чайтанья Матха и всех мировых Гаудия Матхов, Бхагавана Шри Шрилы Бхактисиддханты Сарасвати Госвами Прабхупады.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"template": "The {ordinal} divine appearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
+		"countBase": {
+			"year": 2027,
+			"n": 154
+		},
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E200",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Saranga Goswami Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Саранги Госвами Махараджа.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Shashthi",
+		"tithiNumber": 6,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E201",
+		"en": "Disappearance of Sripad Krishna Govinda Das Adhikari.",
+		"ru": "День ухода Шрипада Кришны Говинды даса Адхикари.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E202",
+		"en": "Disappearance of Sripad Yudhamanyu Prabhu Seva Vikram.",
+		"ru": "День ухода Шрипада Юдхаманью Прабху Сева Викрама.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E203",
+		"en": "Sri Sri Shivaratri (optional fast).",
+		"ru": "Шри Шиваратри (пост по желанию).",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E204",
+		"en": "Anniversary festival of the installation of Sri Sadashiva Gangadhar, Sri Govinda Kunda, Nabadwip.",
+		"ru": "Годовщина установления Шри Садашивы Гангадхара, Шри Говинда Кунда, Навадвип.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Krishna",
+		"tithi": "Amavasya",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E205",
+		"en": "Disappearance of Vaishnava Sarvabhauma Srila Jagannath Das Babaji Maharaj, Srila Rasikananda Dev Goswami, and Tridandi Swami Srimad Bhakti Dayita Madhav Maharaj.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Pratipad",
+		"tithiNumber": 1,
+		"shiftedWhen": [
+			"2025-03-01 → Govinda Gaura Dvitiya (because pratipad tithi is short (kshaya))"
+		],
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E206",
+		"en": "Appearance of Srila Bhakti Kusum Ashram Maharaj.",
+		"ru": "День явления Шрилы Бхакти Кусум Ашрама Махараджа.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E207",
+		"en": "Sri Sri Guru Gauranga Gandharva Radha Ramanasundar Jiu installation anniversary festival, at Sree Chaitanya Saraswata Krishnanushilana Sangha, Kaikhali, Kolkata.",
+		"ru": "Фестиваль, посвящённый годовщине установления Божеств Шри Шри Гуру Гауранги Радха Раманасундар Джиу в Шри Чайтанья Сарасвата Кришнанушилана Санге, Кайкали, Калькутта.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E208",
+		"en": "Appearance of Srila Purushottam Thakur.",
+		"ru": "День явления Шрилы Пурушоттама Тхакура.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E209",
+		"en": "Disappearance of Sripad Tulasidas Das Adhikari Prabhu.",
+		"ru": "День ухода Шрипада Туласидаса Даса Адхикари Прабху.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Chaturthi",
+		"tithiNumber": 4,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E210",
+		"en": "Disappearance of Sriyukta Tarangini Devi.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Panchami",
+		"tithiNumber": 5,
+		"shiftedWhen": [
+			"2024-03-15 → Govinda Gaura Shashthi (because panchami tithi is short (kshaya))"
+		],
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E211",
+		"en": "Adhivas festival of Sri Nabadwip Dham Parikrama.",
+		"ru": "Адхивас Шри Навадвип Дхам Парикрамы.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E212",
+		"en": "Beginning of annual seven day festival.",
+		"ru": "Начало ежегодного семидневного фестиваля.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Dashami",
+		"tithiNumber": 10,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E213",
+		"en": "Parikrama of Sri Ishodyan, Sri Yoga Pith (Sriman Mahaprabhu's appearance place), Srivas Angan, Sri Nrisimha Mandir, Sri Advaita Bhavan, Murari Gupta Bhavan, Sri Chaitanya Math, the Temple of Sri Sri Gandharvika-Giridhari and Sriman Mahaprabhu surrounded by the Acharyas of the four Vaishnava sampradayas, Srila Prabhupad's Samadhi Mandir, Srila Gaura Kishor Das Babaji Maharaj's Samadhi, Sri Kazi Samadhi, Sharadanga Sri Jagannath Mandir, Sridhar Angan, and Sri Antardwip.",
+		"ru": "Парикрама Шри Ишодьяна, Шри Йогапитха (места явления Шримана Махапрабху), Шривас Ангана, Шри Нрисимха Мандира, Шри Адвайта Бхавана, Мурари Гупта Бхавана, Шри Чайтанья Матха, храма Шри Шри Гандхарвика-Гиридхари и Шримана Махапрабху, а также ачарьев четырёх вайшнавских сампрадай, самадхи-мандира Шрилы Прабхупады, самадхи Шрилы Гауракишора даса Бабаджи Махараджа, самадхи Шри Чханда Кази, Шараданга Шри Джаганнатха Мандира, Шридхар Ангана, Шри Симантадвипа, Шри Рудрадвипа и Шри Антардвипа.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E214",
+		"en": "Sri Nabadwip Dham Parikrama begins.",
+		"ru": "Начало Шри Навадвип Дхамa Парикрамы.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Ekadashi",
+		"tithiNumber": 11,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E215",
+		"en": "Disappearance of Sripad Madhavendra Puri.",
+		"ru": "День ухода Шрилы Мадхавендры Пури.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E216",
+		"en": "Parikrama of Praudha Maya, Vriddha Shiva, Sri Vishnu Priya's Deity of Sri Gauranga, Sri Jagannath Das Babaji Maharaj's Samadhi Mandir, Sri Koladwip, and other places.",
+		"ru": "Парикрама храма Праудха Майи, Вриддха Шивы, Божества Шри Гауранги, установленного Шри Вишнуприей, Самадхи Мандира Шри Джаганнатха даса Бабаджи Махараджа, Шри Коладвипа и других святых мест.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Dvadashi",
+		"tithiNumber": 12,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E217",
+		"en": "Parikrama of Sri Godrumadwip and Madhyadwip, Sri Surabhi Kunj, Suvarna Bihar Math, Sri Nrisimha Palli, Sri Harihara Ksetra, and other places.",
+		"ru": "Парикрама Шри Годрумадвипа и Мадхьядвипа, Шри Сурабхи Кунджа, Суварнабихар Матха, Шри Нрисимха Палли, Шри Харихара Кшетры и других святых мест.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Trayodashi",
+		"tithiNumber": 13,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E218",
+		"en": "Adhivas observance ceremony of the appearance of Sri Gauranga.",
+		"ru": "Адхивас явления Шри Гауранги.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E219",
+		"en": "Parikrama of Sri Koladwip, Sri Ritudwip, Sri Jahnudwip, Sri Modadrumadwip, Old Sri Sri Gaura-Gadadhar Mandir, Vidya Nagar Sarvabhauma Gaudiya Math, Srila Vrindavan Das Thakur's appearance place, and the Deity served by Sri Saranga Murari and Vasudev Datta Thakur.",
+		"ru": "Парикрама Шри Коладвипа, Шри Ритудвипа, Шри Джахнудвипа, Шри Модадрумадвипа, старого Шри Шри Гаура-Гададхар Мандира, Видьянагар Сарвабхаума Гаудия Матха, места явления Шрилы Вриндавана даса Тхакура и Божеств Шри Саранга Мурари и Васудева Датты Тхакура.",
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Chaturdashi",
+		"tithiNumber": 14,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E220",
+		"en": "Divine appearance of Sri Gauranga.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"notes": [
+			"Total fast until moonrise, then no grains"
+		],
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E221",
+		"en": "End of year 541 Gaurabda.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"template": "End of year {n} Gaurabda.",
+		"countBase": {
+			"year": 2027,
+			"n": 541
+		},
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E222",
+		"en": "Grand festival at Sri Chaitanya Saraswat Math.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E223",
+		"en": "Special offering of worship and arati.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E224",
+		"en": "Sri Chaitanya-charitamrita reading and mahasankirtan.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E225",
+		"en": "Sri Gaura Purnima.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E226",
+		"en": "Sri Gauravirbhava Paurnamasi.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E227",
+		"en": "Vasantotsav and Dol Yatra of Sri Sri Radha-Govinda.",
+		"ru": null,
+		"basis": "lunar",
+		"masa": "Govinda",
+		"paksha": "Gaura",
+		"tithi": "Purnima",
+		"tithiNumber": 15,
+		"years": [
+			539,
+			541
+		]
+	},
+	{
+		"id": "E228",
+		"en": "Christmas Day.",
+		"ru": "Рождество.",
+		"basis": "gregorian",
+		"gregorian": "12-25",
+		"observedDates": [
+			"2023-12-25",
+			"2024-12-25"
+		],
+		"years": [
+			538,
+			539
+		]
+	},
+	{
+		"id": "E229",
+		"en": "New Year's Day.",
+		"ru": "Новый год.",
+		"basis": "gregorian",
+		"gregorian": "01-01",
+		"observedDates": [
+			"2024-01-01",
+			"2025-01-01"
+		],
+		"years": [
+			538,
+			539
+		]
+	},
+	{
+		"id": "E230",
+		"en": "Remembrance of Sriman Mahaprabhu's sannyas-lila.",
+		"ru": "Памятование о санньяса-лиле Шримана Махапрабху.",
+		"basis": "solar",
+		"observedDates": [
+			"2024-01-15",
+			"2025-01-15",
+			"2026-01-15",
+			"2027-01-16"
+		],
+		"years": [
+			538,
+			539,
+			541
+		]
+	},
+	{
+		"id": "E231",
+		"en": "Sriman Mahaprabhu leaves Nabadwip in the night to go to Katwa to take sannyas (Makar Sankranti, the day on which Mahaprabhu departs from his home to take the vows of sannyasa, is calculated annually based on the solar calendar).",
+		"ru": "Шриман Махапрабху ночью покидает Навадвип и отправляется в Катву, чтобы принять санньясу (День, в который Махапрабху покидает дом, чтобы принять санньясу — макара-санкранти — вычисляется каждый год по солнечному календарю).",
+		"basis": "solar",
+		"observedDates": [
+			"2024-01-13",
+			"2025-01-13",
+			"2026-01-13",
+			"2027-01-14"
+		],
+		"years": [
+			538,
+			539,
+			541
+		],
+		"otherWordings": [
+			"Sriman Mahaprabhu leaves Nabadwip in the night to go to Katwa to take sannyas."
+		]
+	}
+]
