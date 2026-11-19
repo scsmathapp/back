@@ -24,7 +24,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import * as SS from './astro/suryaSiddhanta.js';
 import * as MOD from './astro/modern.js';
-import { tithiTransitions } from './tithi.js';
+import { tithiTransitions, clockShift } from './tithi.js';
 import { gaudiyaMonth } from './masa.js';
 import { jdFromISO, jdToDate, tzOffsetMinutes } from './time.js';
 import { getLocation } from './locations.js';
@@ -43,8 +43,17 @@ export const NAKSHATRA_MD_ALL = { 6: 'Jaya', 21: 'Vijaya', 3: 'Jayanti', 7: 'Pap
 const NAKSHATRA_MD_DEFAULT = ['Jayanti'];
 export const MD_LABEL = { unmilani: 'Unmilani', vyanjuli: 'Vyanjuli', trisprisha: 'Trisprisha', pakshavardhini: 'Paksha Varddhini' };
 
-/** Sidereal nakshatra index (0 = Ashvini) of the SS Moon. */
-export const nakshatraAt = (jd) => Math.floor(SS.trueMoon(SS.ahargana(jd)).true / (360 / 27));
+/** Sidereal nakshatra index (0 = Ashvini) of the SS Moon, on the panjika clock (as tithis). */
+export const nakshatraAt = (jd) => Math.floor(SS.trueMoon(SS.ahargana(jd - clockShift(jd))).true / (360 / 27));
+const SHRAVANA = 21;
+/** End of the nakshatra current at jd (minute precision). */
+function nakshatraEnd(jd) {
+	const n = nakshatraAt(jd);
+	let a = jd, b = jd;
+	while (nakshatraAt(b) === n) { a = b; b += 1 / 24; }
+	for (let i = 0; i < 20; i++) { const m = (a + b) / 2; nakshatraAt(m) === n ? (a = m) : (b = m); }
+	return b;
+}
 
 // ---------------------------------------------------------------- civil-day helpers for a place
 
@@ -84,7 +93,7 @@ function makeSun(loc, engine) {
  */
 export function computeEkadashis(where, fromISO, toISO, opts = {}) {
 	const loc = place(where);
-	SS.setBija(opts.bija ?? SS.GUPTA_FITTED_BIJA);
+	SS.setBija(opts.bija ?? SS.MADAN_GUPTA_BIJA);
 	const enabledNak = opts.nakshatraMahadvadashi ?? NAKSHATRA_MD_DEFAULT;
 	const sunrise = makeSun(loc, opts.sunrise || 'ss');
 	const sunset = (iso) => sunrise(iso, true);
@@ -149,21 +158,33 @@ export function computeEkadashis(where, fromISO, toISO, opts = {}) {
 		const sr = sunrise(pd), st = sunset(pd);
 		const third = sr + (st - sr) / 3;
 		let start = sr, end = third;
-		if (W.start <= sr && sr < W.end) {
+		if (sr < W.end) { // Dvadashi at sunrise (or not yet begun, e.g. Unmilani): parana after Hari-vasara, within Dvadashi
 			start = Math.max(sr, W.start + (W.end - W.start) / 4);
-			end = Math.min(W.end, third);
-		} else if (sr < W.start) { // Dvadashi not yet begun (e.g. Unmilani): parana after Hari-vasara within Dvadashi
-			start = Math.max(sr, W.start + (W.end - W.start) / 4);
-			end = Math.min(W.end, third);
+			// Hari-vasara lasting beyond the first third of daytime: parana until sunset (published Nabadwip 2023-12-09, 2025-11-16)
+			end = start >= third ? Math.min(W.end, st) : Math.min(W.end, third);
 		}
-
 		const masa = gaudiyaMonth((E.start + E.end) / 2);
 		const named = EKADASHI_NAMES.find((n) => n.masa === masa.masa && n.paksha === masa.paksha);
+		// Vishnu-shrinkhala-yoga (Parshva / Vamana Dvadashi), provisional rule fitted to the published calendars:
+		// Shravana nakshatra joins Ekadashi and Dvadashi, and is present at the sunrise of the fast day (with Ekadashi)
+		// or at the sunrise of the parana day (with Dvadashi). Fits Gaurabda 541 in all 114 cities and 539 in all;
+		// 540 misses 4 far-eastern cities, 538 differs in ~27 cities (rule to be confirmed by the publisher).
+		// Then parana starts after Shravana ends (published Nabadwip 2026-09-23: 08:51).
+		let shrinkhala = false;
+		if (/^Parshva/.test(named?.en ?? '')) {
+			const s1 = sunrise(fast);
+			const shrAt = (jd) => nakshatraAt(jd) === SHRAVANA;
+			const withEk = shrAt(E.end - 1 / 1440) || shrAt(Math.max(E.start, s1)); // Shravana during Ekadashi
+			const withDv = shrAt(E.end + 1 / 1440); // and still at the start of Dvadashi
+			shrinkhala = withEk && withDv && ((shrAt(s1) && s1 < E.end) || (shrAt(sr) && sr < W.end));
+			if (shrinkhala && shrAt(start)) start = Math.min(nakshatraEnd(start), end);
+		}
+
 		results.push({
 			name: named?.en ?? `${masa.masa} ${masa.paksha} Ekadashi`,
 			ru: named?.ru ?? null,
 			masa: masa.title, paksha: masa.paksha,
-			type, ...(mahadvadashi ? { mahadvadashi: `${MD_LABEL[type] ?? nak} Mahadvadashi` } : {}),
+			type, ...(shrinkhala ? { yoga: 'Vishnu-shrinkhala-yoga' } : {}), ...(mahadvadashi ? { mahadvadashi: `${MD_LABEL[type] ?? nak} Mahadvadashi` } : {}),
 			fastDate: fast,
 			...(noFast ? { noFast: { date: noFast, reason: noFastReason } } : {}),
 			parana: { date: pd, start: hhmm(clockMinutes(start, loc.tz, pd)), end: hhmm(clockMinutes(end, loc.tz, pd)),

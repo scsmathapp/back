@@ -16,6 +16,24 @@ let guptaMotion = 'instant';
 export function setGuptaMotion(m) { guptaMotion = m; refCache.clear(); }
 
 const ssElong = (jd) => { const A = ss.ahargana(jd); return ((ss.trueMoon(A).true - ss.trueSun(A).true) % 360 + 360) % 360; };
+
+/**
+ * Panjika clock correction for the 'ss' engine. The printed Madan Gupta tithi times differ from the exact SS
+ * instants by a term shaped like the equation of time: printed ≈ SS + kb·bhujantara + ku·udayantara
+ * (bhujantara, udayantara in minutes of time, as in the SS sunrise). Fitted on the 1433 tables:
+ * kb 0.8, ku −0.9 (with MADAN_GUPTA_BIJA). Set both to 0 for the exact SS instant.
+ */
+export const panjikaClock = { bhujantara: 0.8, udayantara: -0.9 };
+export function setPanjikaClock(c = {}) { Object.assign(panjikaClock, { bhujantara: 0, udayantara: 0 }, c); }
+/** Clock shift (days) at an instant: printed time − exact SS time. */
+export function clockShift(jd) {
+	if (!panjikaClock.bhujantara && !panjikaClock.udayantara) return 0;
+	const s = ss.solarState(jd);
+	const b = s.sun.equation * 4, u = (s.eqTimeDeg - s.sun.equation) * 4;
+	return (panjikaClock.bhujantara * b + panjikaClock.udayantara * u) / 1440;
+}
+/** Elongation on the panjika clock: the SS value at the instant the printed clock calls jd. */
+const ssElongClock = (jd) => ssElong(jd - clockShift(jd));
 const refCache = new Map();
 /** Nabadwip SS sunrise of civil day n (JD of 0h UT), with elongation and its daily rate there. */
 function refDay(jd0) {
@@ -49,7 +67,7 @@ export function elongation(jdUT, engine = 'ss') {
 	let d;
 	if (engine === 'modern') d = modern.moonLongitude(jdUT) - modern.sunLongitude(jdUT);
 	else if (engine === 'gupta') d = guptaElong(jdUT);
-	else { const A = ss.ahargana(jdUT); d = ss.trueMoon(A).true - ss.trueSun(A).true; }
+	else d = ssElongClock(jdUT);
 	return ((d % 360) + 360) % 360;
 }
 

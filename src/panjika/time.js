@@ -23,8 +23,25 @@ function formatter(tz) {
 	return fmtCache.get(tz);
 }
 
+/**
+ * Zones no longer in the IANA database that the published calendars still use.
+ * 'Legacy/Mexico': UTC−6 with the summer time Mexico abolished in Oct 2022 (UTC−5 from the first Sunday of April
+ * to the last Sunday of October, 02:00 local).
+ */
+const nthSunday = (y, m, n) => { const d = new Date(Date.UTC(y, m, 1)); const first = 1 + ((7 - d.getUTCDay()) % 7); return first + 7 * (n - 1); };
+const lastSunday = (y, m) => { const last = new Date(Date.UTC(y, m + 1, 0)); return last.getUTCDate() - last.getUTCDay(); };
+const LEGACY = {
+	'Legacy/Mexico': (date) => {
+		const y = date.getUTCFullYear();
+		const start = Date.UTC(y, 3, nthSunday(y, 3, 1), 2 + 6); // 02:00 CST
+		const end = Date.UTC(y, 9, lastSunday(y, 9), 2 + 5); // 02:00 CDT
+		return date.getTime() >= start && date.getTime() < end ? -300 : -360;
+	}
+};
+
 /** Offset of `tz` from UTC in minutes at the instant `date`. */
 export function tzOffsetMinutes(tz, date) {
+	if (LEGACY[tz]) return LEGACY[tz](date);
 	const p = Object.fromEntries(formatter(tz).formatToParts(date).map((x) => [x.type, x.value]));
 	const asUTC = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second);
 	return Math.round((asUTC - Math.floor(date.getTime() / 1000) * 1000) / 60000);

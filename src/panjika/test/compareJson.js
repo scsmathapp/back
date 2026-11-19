@@ -31,7 +31,8 @@ const sunriseMode = arg('sunrise') || 'ss'; // project decision: SS sunrise ever
 const onlyCity = arg('city');
 const LIST = args.includes('--list');
 const ENGINES = (arg('engines') || 'ss,gupta,modern').split(',');
-SS.setBija({ moon: +(arg('bija-moon') || 0), moonApogee: +(arg('bija-apogee') || 0), sun: +(arg('bija-sun') || 0) });
+const B = SS.MADAN_GUPTA_BIJA; // default: fitted to the printed Madan Gupta 1433 tables
+SS.setBija({ moon: +(arg('bija-moon') ?? B.moon), moonApogee: +(arg('bija-apogee') ?? B.moonApogee), sun: +(arg('bija-sun') ?? B.sun) });
 if (arg('gupta-motion')) setGuptaMotion(arg('gupta-motion'));
 
 const NAMES = ['pratipad', 'dvitiya', 'tritiya', 'chaturthi', 'panchami', 'shashthi', 'saptami', 'ashtami',

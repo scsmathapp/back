@@ -138,6 +138,13 @@ export function setBija(b = {}) { Object.assign(bija, { sun: 0, moon: 0, moonApo
  */
 export const GUPTA_FITTED_BIJA = Object.freeze({ sun: 0, moon: -0.08, moonApogee: -2 });
 
+/**
+ * Bīja fitted to the printed Madan Gupta Full Panjika 1433 (2026–27) tables of Ekadashi, Purnima and Amavasya
+ * start/end times (98 instants, data/madanGupta1433.json), together with the panjika clock correction in tithi.js.
+ * Result: rms 2.2 min, 95 of 98 within 5 min (bare SS: rms 9.3 min).
+ */
+export const MADAN_GUPTA_BIJA = Object.freeze({ sun: 0, moon: -0.1, moonApogee: -1.75 });
+
 export const meanSun = (A) => norm360(meanFromKali(REVOLUTIONS.sun, A) + bija.sun);
 export const meanMoon = (A) => norm360(meanFromKali(REVOLUTIONS.moon, A) + bija.moon);
 export const sunApogee = (A) => meanFromCreation(KALPA_REVOLUTIONS.sunApogee / KALPA_MAHAYUGAS, A); // ≈ 77°7′

@@ -6,12 +6,13 @@
  *   types         Mahadvadashi / viddha labels
  *   parana        start and end of "Paran between A and B" on the computed parana day
  *
- * Usage: node src/panjika/test/compareEkadashi.js [--city=slug] [--sunrise=ss|modern] [--list]
+ * Usage: node src/panjika/test/compareEkadashi.js [--city=slug] [--sunrise=ss|modern] [--tz=official|published] [--list]
  */
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { computeEkadashis } from '../ekadashi.js';
+import { setTimeZoneMode } from '../locations.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIR = path.resolve(__dirname, '../../assets/json');
@@ -20,6 +21,7 @@ const arg = (k) => (args.find((a) => a.startsWith(`--${k}=`)) || '').split('=')[
 const onlyCity = arg('city');
 const sunriseMode = arg('sunrise') || 'ss';
 const LIST = args.includes('--list');
+if (arg('tz')) setTimeZoneMode(arg('tz')); // 'published' = clocks of the published calendars (locations.js PUBLISHED_TZ)
 
 const clean = (s) => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
 const FAST = /(?:Ekadashi|Mahadvadashi)\.\s*Fast\b(?! until)|Fast today[^.]*because ekadashi was short|Fast for (?:Vishnu|Vamanadev)/;

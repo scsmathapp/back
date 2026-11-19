@@ -50,10 +50,26 @@ for (const [slug, [lat, lon, tz]] of Object.entries(EXTRA)) {
 	if (!bySlug.has(slug)) bySlug.set(slug, { slug, name: slug, lat, lon, tz });
 }
 
+/**
+ * Clocks used by the published SCSMath calendars where they differ from today's official time (found by comparing
+ * parana times, Gaurabda 538–541): Mexico still with summer time, Kazakhstan still UTC+6 (official UTC+5 since
+ * March 2024), Donetsk and Luhansk on Kyiv time.
+ */
+export const PUBLISHED_TZ = {
+	mexico_city: 'Legacy/Mexico', guadalajara: 'Legacy/Mexico', morelia: 'Legacy/Mexico', san_luis_potosi: 'Legacy/Mexico',
+	veracruz: 'Legacy/Mexico', merida: 'Legacy/Mexico',
+	almaty: 'Etc/GMT-6', petropavl: 'Etc/GMT-6',
+	donetsk: 'Europe/Kiev', luhansk: 'Europe/Kiev'
+};
+/** 'official' (default): current IANA zones. 'published': the clocks of the published calendars (PUBLISHED_TZ). */
+let tzMode = 'official';
+export function setTimeZoneMode(mode) { tzMode = mode; }
+
 export function getLocation(slug) {
 	const loc = bySlug.get(slug) || bySlug.get(slug.replace(/_/g, '-'));
 	if (!loc) throw new Error(`Unknown location: ${slug}`);
-	return loc;
+	const key = loc.slug.replace(/-/g, '_');
+	return tzMode === 'published' && PUBLISHED_TZ[key] ? { ...loc, tz: PUBLISHED_TZ[key] } : loc;
 }
 
 export const allLocations = () => [...new Set(bySlug.values())];

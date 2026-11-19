@@ -1,0 +1,62 @@
+{
+  "source": "Sri Madan Gupta Full Panjika, Bengali year 1433 (Shakabda 1948, 2026-27), pages 22-23 (scan 1433.pdf p.21): Ekadashi, Purnima and Amavasya tables. Times as printed; the Bengali day runs from sunrise to sunrise (ratri/shesharatri after midnight belong to the previous civil date).",
+  "parts": {
+    "diba": "day", "apah": "afternoon (aparahna)", "sandhya": "evening", "ratri": "night", "shesharatri": "last part of night, before sunrise"
+  },
+  "knownDates": { "2 Baishakh": "2026-04-16" },
+  "ekadashi": [
+    { "fast": "13 Baishakh Mon", "start": "12 Baishakh ratri 8:44", "end": "13 Baishakh ratri 7:56" },
+    { "fast": "29 Baishakh Wed", "start": "28 Baishakh diba 9:56", "end": "29 Baishakh diba 9:03" },
+    { "fast": "12 Jyaishtha Wed", "start": "11 Jyaishtha diba 7:53", "end": "12 Jyaishtha diba 8:02" },
+    { "fast": "27 Jyaishtha Thu", "start": "26 Jyaishtha ratri 7:49", "end": "27 Jyaishtha sandhya 6:08" },
+    { "fast": "10 Asharh Thu", "note": "Nirjala", "start": "9 Asharh ratri 8:22", "end": "10 Asharh ratri 9:29" },
+    { "fast": "25 Asharh Fri", "start": "24 Asharh ratri 3:57", "end": "25 Asharh ratri 1:44" },
+    { "fast": "8 Shravan Sat", "note": "Shayan", "start": "7 Shravan diba 10:34", "end": "8 Shravan diba 12:14" },
+    { "fast": "23 Shravan Sun", "start": "22 Shravan diba 11:12", "end": "23 Shravan diba 8:45" },
+    { "fast": "5 Bhadra Sun", "start": "4 Bhadra ratri 1:59", "end": "5 Bhadra shesharatri 4:01" },
+    { "fast": "20 Bhadra Mon", "start": "19 Bhadra sandhya 6:32", "end": "20 Bhadra apah 4:09" },
+    { "fast": "4 Ashvin Tue", "note": "Parshva", "start": "3 Ashvin sandhya 6:23", "end": "4 Ashvin ratri 8:01" },
+    { "fast": "18 Ashvin Tue", "start": "17 Ashvin ratri 2:55", "end": "18 Ashvin ratri 12:55" },
+    { "fast": "4 Kartik Thu", "start": "3 Kartik diba 10:47", "end": "4 Kartik diba 11:36" },
+    { "fast": "18 Kartik Thu", "start": "17 Kartik diba 1:11", "end": "18 Kartik diba 11:55" },
+    { "fast": "3 Agrahayan Fri", "note": "Utthan", "start": "2 Agrahayan ratri 2:26", "end": "3 Agrahayan ratri 2:13" },
+    { "fast": "17 Agrahayan Fri", "start": "16 Agrahayan ratri 2:00", "end": "17 Agrahayan ratri 1:40" },
+    { "fast": "4 Poush Sun", "start": "3 Poush sandhya 4:50", "end": "4 Poush diba 3:41" },
+    { "fast": "18 Poush Sun", "start": "17 Poush sandhya 5:31", "end": "18 Poush ratri 6:17" },
+    { "fast": "3 Magh Mon", "start": "2 Magh shesharatri 5:38", "end": "3 Magh ratri 3:45" },
+    { "fast": "18 Magh Tue", "start": "17 Magh diba 11:11", "end": "18 Magh diba 12:51" },
+    { "fast": "4 Phalgun Wed", "note": "Bhaimi", "start": "3 Phalgun apah 4:40", "end": "4 Phalgun diba 2:23" },
+    { "fast": "19 Phalgun Thu", "start": "17 Phalgun shesharatri 5:48", "end": "19 Phalgun diba 7:55" },
+    { "fast": "3 Chaitra Thu", "start": "2 Chaitra ratri 2:26", "end": "3 Chaitra ratri 11:53" },
+    { "fast": "18 Chaitra Fri", "start": "17 Chaitra ratri 11:57", "end": "18 Chaitra ratri 1:49" }
+  ],
+  "purnima": [
+    { "start": "16 Baishakh Thu ratri 8:29", "end": "17 Baishakh Fri ratri 9:39" },
+    { "start": "15 Jyaishtha Sat diba 11:21", "end": "16 Jyaishtha Sun diba 1:12" },
+    { "start": "13 Asharh Sun ratri 2:47", "end": "14 Asharh Mon shesharatri 4:48" },
+    { "start": "11 Shravan Tue sandhya 6:06", "end": "12 Shravan Wed ratri 7:40" },
+    { "start": "9 Bhadra Thu diba 8:43", "end": "10 Bhadra Fri diba 9:28" },
+    { "start": "7 Ashvin Fri ratri 10:20", "end": "8 Ashvin Sat ratri 10:05" },
+    { "start": "7 Kartik Sun diba 10:59", "end": "8 Kartik Mon diba 9:50" },
+    { "start": "6 Agrahayan Mon ratri 10:52", "end": "7 Agrahayan Tue ratri 9:12" },
+    { "start": "7 Poush Wed diba 10:13", "end": "8 Poush Thu diba 7:59" },
+    { "start": "6 Magh Thu ratri 9:03", "end": "7 Magh Fri ratri 6:42" },
+    { "start": "7 Phalgun Sat diba 7:23", "end": "7 Phalgun Sat shesharatri 5:18" },
+    { "start": "6 Chaitra Sun sandhya 5:36", "end": "7 Chaitra Mon apah 4:02" }
+  ],
+  "amavasya": [
+    { "start": "2 Baishakh Thu ratri 7:06", "end": "3 Baishakh Fri apah 5:25" },
+    { "start": "31 Baishakh Fri shesharatri 4:02", "end": "1 Jyaishtha Sat ratri 1:51" },
+    { "start": "30 Jyaishtha Sun diba 11:33", "end": "31 Jyaishtha Mon diba 9:05" },
+    { "start": "28 Asharh Mon sandhya 6:25", "end": "29 Asharh Tue apah 4:01" },
+    { "start": "25 Shravan Tue ratri 1:38", "end": "26 Shravan Wed ratri 11:37" },
+    { "start": "23 Bhadra Thu diba 10:10", "end": "24 Bhadra Fri diba 8:50" },
+    { "start": "21 Ashvin Fri ratri 8:59", "end": "22 Ashvin Sat ratri 8:34" },
+    { "start": "21 Kartik Sun diba 10:48", "end": "22 Kartik Mon diba 11:27" },
+    { "start": "20 Agrahayan Mon ratri 3:48", "end": "21 Agrahayan Tue shesharatri 5:25" },
+    { "start": "21 Poush Wed ratri 11:11", "end": "22 Poush Thu ratri 1:21" },
+    { "start": "21 Magh Fri ratri 7:07", "end": "22 Magh Sat ratri 9:03" },
+    { "start": "22 Phalgun Sun diba 1:26", "end": "23 Phalgun Mon diba 2:34" },
+    { "start": "21 Chaitra Mon shesharatri 5:01", "end": "22 Chaitra Tue shesharatri 5:04" }
+  ]
+}
