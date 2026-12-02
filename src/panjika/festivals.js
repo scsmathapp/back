@@ -152,6 +152,14 @@ export function computeFestivals(fromISO, toISO, opts = {}) {
 				});
 				push(ev, day ?? t.date, { rule: timeRule.at });
 			}
+		} else if (ev.basis === 'lunar' && /^(Sri Rama Navami|Appearance at noon of Sri Ramachandra)/.test(ev.en)) {
+			// Rama Navami (fast until noon): a kshaya Navami normally moves to the next day, but if the Ekadashi fast
+			// then falls on the day right after it, Rama Navami is kept on the Ashtami day instead, so the Navami fast
+			// does not run straight into the Ekadashi fast (valakhilya.github.io/b_a_dandi/posts/gvc; e.g. 2037, 2038).
+			for (const t of lunarDates(ev)) {
+				if (t.kshaya && anchorDates('ekadashi:Kamada Ekadashi').includes(addDays(t.date, 1))) push(ev, addDays(t.date, -1), { kshaya: true, rule: 'kshaya navami before pure ekadashi' });
+				else push(ev, t.date, t.kshaya ? { kshaya: true } : {});
+			}
 		} else if (ev.basis === 'lunar') {
 			for (const t of lunarDates(ev)) push(ev, t.date, t.kshaya ? { kshaya: true } : {});
 		} else if (ev.basis === 'gregorian') {

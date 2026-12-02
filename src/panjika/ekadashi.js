@@ -14,6 +14,7 @@
  *   6. Kshaya         Ekadashi covers no sunrise                   → fast on the day after it starts
  *   7. Viddha         Dashami present at Arunodaya (96 min before sunrise) → fast on the next day
  *   8. Otherwise      fast on the day Ekadashi is at sunrise
+ *   Kamada (Vishnu Gaura) skips 1–5: Gaura Dvadashi is Srila Govinda Maharaj's disappearance day
  * Parana is on the day after the fast:
  *   start = sunrise, or the end of Hari-vasara (first ¼ of Dvadashi) if later
  *   end   = end of Dvadashi or end of the first ⅓ of daytime, whichever is earlier
@@ -141,11 +142,20 @@ export function computeEkadashis(where, fromISO, toISO, opts = {}) {
 		const nakName = NAKSHATRA_MD_ALL[nakId];
 		const nak = nakDay != null && nakName && enabledNak.includes(nakName) && nakshatraAt(W.start) === nakId ? nakName : null;
 
-		if (ekDays.length >= 2) { type = 'unmilani'; fast = ekDays[1]; }
+		const masa = gaudiyaMonth((E.start + E.end) / 2);
+		const named = EKADASHI_NAMES.find((n) => n.masa === masa.masa && n.paksha === masa.paksha);
+		// Kamada (Vishnu Gaura): the next day (Gaura Dvadashi) is Srila Govinda Maharaj's disappearance, so the fast
+		// stays on Ekadashi with parana on Dvadashi even in a Mahadvadashi year (valakhilya.github.io/b_a_dandi/posts/gvc;
+		// published 2023–2025 agree).
+		const noMahadvadashi = /^Kamada/.test(named?.en ?? '');
+
+		if (noMahadvadashi) { /* skip the Mahadvadashi rules */ }
+		else if (ekDays.length >= 2) { type = 'unmilani'; fast = ekDays[1]; }
 		else if (dvDays.length >= 2) { type = 'vyanjuli'; fast = dvDays[0]; }
 		else if (trisprishaDay) { type = 'trisprisha'; fast = trisprishaDay; }
 		else if (pDays.length >= 2 && dvDays.length) { type = 'pakshavardhini'; fast = dvDays[0]; }
 		else if (nak) { type = nak.toLowerCase(); fast = nakDay; }
+		if (fast) { /* Mahadvadashi */ }
 		else if (!day1) { type = 'kshaya'; fast = firstDayAfter(E.start); }
 		else if (arunodaya(day1) < E.start) { type = 'viddha'; fast = addDays(day1, 1); noFast = day1; noFastReason = 'dashami viddha at dawn'; }
 		else fast = day1;
@@ -162,14 +172,14 @@ export function computeEkadashis(where, fromISO, toISO, opts = {}) {
 			start = Math.max(sr, W.start + (W.end - W.start) / 4);
 			// Hari-vasara lasting beyond the first third of daytime: parana until sunset (published Nabadwip 2023-12-09, 2025-11-16)
 			end = start >= third ? Math.min(W.end, st) : Math.min(W.end, third);
+			// Kamada: the parana falls on Govinda Maharaj's festival day. When Hari-vasara runs past the first third,
+			// the published calendars give sunrise to the first third instead (2023-04-02 in all such cities).
+			if (noMahadvadashi && start >= third) { start = sr; end = Math.min(W.end, third); }
 		}
-		const masa = gaudiyaMonth((E.start + E.end) / 2);
-		const named = EKADASHI_NAMES.find((n) => n.masa === masa.masa && n.paksha === masa.paksha);
 		// Vishnu-shrinkhala-yoga (Parshva / Vamana Dvadashi), provisional rule fitted to the published calendars:
 		// Shravana nakshatra joins Ekadashi and Dvadashi, and is present at the sunrise of the fast day (with Ekadashi)
 		// or at the sunrise of the parana day (with Dvadashi). Fits Gaurabda 541 in all 114 cities and 539 in all;
 		// 540 misses 4 far-eastern cities, 538 differs in ~27 cities (rule to be confirmed by the publisher).
-		// Then parana starts after Shravana ends (published Nabadwip 2026-09-23: 08:51).
 		let shrinkhala = false;
 		if (/^Parshva/.test(named?.en ?? '')) {
 			const s1 = sunrise(fast);
@@ -177,7 +187,14 @@ export function computeEkadashis(where, fromISO, toISO, opts = {}) {
 			const withEk = shrAt(E.end - 1 / 1440) || shrAt(Math.max(E.start, s1)); // Shravana during Ekadashi
 			const withDv = shrAt(E.end + 1 / 1440); // and still at the start of Dvadashi
 			shrinkhala = withEk && withDv && ((shrAt(s1) && s1 < E.end) || (shrAt(sr) && sr < W.end));
-			if (shrinkhala && shrAt(start)) start = Math.min(nakshatraEnd(start), end);
+			// Paran (valakhilya.github.io/b_a_dandi/posts/gvc): when Shravana and Dvadashi are both at the parana sunrise,
+			// break after the shorter of the two ends, before the longer. The publisher keeps the usual purvahna limit
+			// (until sunset when the start is already past it). Parshva parana within 3 min: 374 of 413 (before: 365).
+			if (shrinkhala && shrAt(sr) && sr < W.end) {
+				const ne = nakshatraEnd(sr), lo = Math.min(ne, W.end), hi = Math.max(ne, W.end);
+				start = Math.max(start, lo);
+				end = start < third ? Math.min(third, hi) : Math.min(hi, st);
+			}
 		}
 
 		results.push({

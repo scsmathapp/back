@@ -89,7 +89,7 @@ console.log(`Fast dates: ${tot.matched} of ${tot.calc} computed match a publishe
 console.log(`Labels (Mahadvadashi / viddha / kshaya) agree: ${tot.labelOk} of ${tot.labelN}`);
 console.log(`Parana start (computed − published, min): ${stats(paranaStart)}`);
 console.log(`Parana end   (computed − published, min): ${stats(paranaEnd)}`);
-if (onlyCity || misses.length <= 40) { console.log('\nMismatched fast dates:'); misses.forEach((x) => console.log('  ' + x)); }
+if (onlyCity || args.includes("--all") || misses.length <= 40) { console.log('\nMismatched fast dates:'); misses.forEach((x) => console.log('  ' + x)); }
 else {
 	console.log(`\nMismatched fast dates: ${misses.length} (showing 40; use --city to see all for a city)`);
 	misses.slice(0, 40).forEach((x) => console.log('  ' + x));
