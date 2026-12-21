@@ -194,6 +194,34 @@ for (const ev of events.values()) {
 	eventList.push(entry);
 }
 
+// Curated fields of the current catalogue survive a rebuild (current wording from the calendar page, links,
+// retired / computed flags, merged old wordings): see tools/syncFromHtml.js.
+{
+	const prevFile = path.join(OUT, 'events.json');
+	const prev = fs.existsSync(prevFile) ? JSON.parse(fs.readFileSync(prevFile, 'utf8')) : [];
+	const byKey = new Map();
+	for (const p of prev) for (const t of [p.en, ...(p.otherWordings || [])]) byKey.set(eventKey(t), p);
+	const merged = new Map();
+	for (const e of eventList.splice(0)) {
+		const p = byKey.get(eventKey(e.en));
+		if (!p) { eventList.push(e); continue; }
+		const m = merged.get(p);
+		if (m) { // an older wording of the same curated event: fold it in
+			m.years = [...new Set([...m.years, ...e.years])].sort();
+			if (e.shiftedWhen) m.shiftedWhen = [...new Set([...(m.shiftedWhen || []), ...e.shiftedWhen])];
+			continue;
+		}
+		const words = [...new Set([...(p.otherWordings || []), ...(e.otherWordings || []), ...(e.en !== p.en ? [e.en] : [])])].filter((w) => w !== p.en);
+		const out = { ...e, en: p.en, ...(words.length ? { otherWordings: words } : {}) };
+		for (const k of ['links', 'retired', 'computed', 'template', 'countBase']) if (p[k] !== undefined) out[k] = p[k];
+		if (!out.ru && p.ru) out.ru = p.ru;
+		merged.set(p, out);
+		eventList.push(out);
+	}
+	// events added by hand (not yet in any published calendar) are kept as they are
+	for (const p of prev) if (p.manual && !merged.has(p)) eventList.push({ ...p });
+}
+
 const ord = (e) => (e.masa ? masaOrder(e.masa) : 99);
 eventList.sort((a, b) => ord(a) - ord(b) || (a.paksha === b.paksha ? 0 : a.paksha === 'Krishna' ? -1 : 1)
 	|| (a.tithiNumber ?? 0) - (b.tithiNumber ?? 0) || a.en.localeCompare(b.en));

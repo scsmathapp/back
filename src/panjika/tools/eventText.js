@@ -3,7 +3,7 @@
 export const clean = (s) => (s || '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ')
 	.replace(/([a-z])\.?kshaya\)\)\.?/g, '$1 (because tithi is short (kshaya)).') // mangled "…Acharyakshaya))" in some source lines
 	.replace(/\s+/g, ' ').trim();
-export const splitSentences = (s) => clean(s).split(/(?<=[.!])\s+(?=[A-ZА-ЯЁ(«"])/).filter(Boolean);
+export const splitSentences = (s) => clean(s).split(/(?<=[.!])(?<!\b[A-ZА-Я]\.[A-ZА-Я]\.)\s+(?=[A-ZА-ЯЁ(«"])/).filter(Boolean);
 
 export const SHIFT_NOTE = /\s*\((?:because|due to) [^()]*(?:\([^()]*\))?[^()]*\)/i; // "(because dvitiya tithi is short (kshaya))"
 export const IN_CITY = /\s*\((?:in|в) [^()]+\)/gi;

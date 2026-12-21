@@ -77,6 +77,12 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "grand appearance of the Holy Deities of Sripat Hapaniya, Sri Sri Guru Gauranga Radha Gopinath Jiu at Sri Chaitanya Saraswat Ashram.",
+				"href": "http://scsmath.com/events/calendar_events/03_Hapaniya_Deities_Installation.html"
+			}
 		]
 	},
 	{
@@ -167,6 +173,12 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sriman Mahaprabhu's auspicious arrival at Varaha Nagar.",
+				"href": "http://scsmath.com/events/calendar_events/03_VarahaNagar.html"
+			}
 		]
 	},
 	{
@@ -185,6 +197,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sripad Ramanuja Acharya",
+				"href": "http://scsmath.com/events/calendar_events/03_Ramanujacharya.html"
+			},
+			{
+				"text": "Tridandi Swami Srimad Bhakti Hriday Bon Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/07_BonMaharaj.html"
+			}
 		]
 	},
 	{
@@ -236,6 +258,12 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Rama Navami.",
+				"href": "http://scsmath.com/events/calendar_events/04_Rama-navami.html"
+			}
 		]
 	},
 	{
@@ -251,6 +279,12 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Festival in honour of the disappearance of Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/04_SrilaGovindaMaharaj-disap.html"
+			}
 		]
 	},
 	{
@@ -266,6 +300,12 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Shyamananda Prabhu",
+				"href": "http://scsmath.com/events/calendar_events/06_ShyamanandaPrabhu.html"
+			}
 		]
 	},
 	{
@@ -312,6 +352,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sripad Krishnadas Babaji Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/04_KrishnaDasBabaji.html"
+			}
 		]
 	},
 	{
@@ -328,6 +374,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Abhiram Thakur.",
+				"href": "https://vedabase.io/en/library/cc/adi/11/13/"
+			}
 		]
 	},
 	{
@@ -344,6 +396,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Vrindavan Das Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/05_VrindavanDasThakurDisap.html"
+			}
 		]
 	},
 	{
@@ -360,11 +418,17 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sriyukta Saurindranath Bhakti Varidhi Prabhu",
+				"href": "http://scsmath.com/events/calendar_events/04_SaurindranathBhaktiVaridhiPrabhu.html"
+			}
 		]
 	},
 	{
 		"id": "E024",
-		"en": "Disappearance festival of Sri Chaitanya Saraswat Math Acharya and Sevaite Srila Bhakti Nirmal Acharya Maharaj.",
+		"en": "Disappearance of Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj.",
 		"ru": "День ухода Шрилы Бхакти Нирмала Ачарьи Махараджа (поскольку чатурдаши титхи короткий (кшая)).",
 		"basis": "lunar",
 		"masa": "Madhusudan",
@@ -377,24 +441,21 @@
 		"years": [
 			538,
 			539,
-			540
+			540,
+			541
+		],
+		"otherWordings": [
+			"Disappearance festival of Sri Chaitanya Saraswat Math Acharya and Sevaite Srila Bhakti Nirmal Acharya Maharaj."
+		],
+		"links": [
+			{
+				"text": "Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj",
+				"href": "http://scsmath.com/docs/acharya_maharaj.html"
+			}
 		]
 	},
 	{
 		"id": "E025",
-		"en": "Disappearance of Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj.",
-		"ru": "День ухода Триданди Свами Шрилы Бхакти Нирмала Ачарьи Махараджа.",
-		"basis": "lunar",
-		"masa": "Madhusudan",
-		"paksha": "Krishna",
-		"tithi": "Chaturdashi",
-		"tithiNumber": 14,
-		"years": [
-			541
-		]
-	},
-	{
-		"id": "E026",
 		"en": "Appearance of Srila Gadadhar Pandit.",
 		"ru": "День явления Шрилы Гададхара Пандита.",
 		"basis": "lunar",
@@ -407,10 +468,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Srila Gadadhar Pandit.",
+				"href": "http://scsmath.com/events/calendar_events/04_GadadharPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E027",
+		"id": "E026",
 		"en": "Appearance of Tridandi Swami Srimad Bhakti Aloka Paramahamsa Maharaj.",
 		"ru": "День явления Триданди Свами Шримад Бхакти Алоки Парамахамсы Махараджа.",
 		"basis": "lunar",
@@ -423,7 +490,25 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srimad Bhakti Aloka Paramahamsa Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/04_ParamahamsaMj_BhaktiAlok.html"
+			}
 		]
+	},
+	{
+		"id": "E027",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Pranay Padmanabha Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Праная Падманабхи Махараджа.",
+		"basis": "lunar",
+		"masa": "Madhusudan",
+		"paksha": "Gaura",
+		"tithi": "Dvitiya",
+		"tithiNumber": 2,
+		"years": [],
+		"manual": "Added on request (2026-12-21); not yet in a published calendar."
 	},
 	{
 		"id": "E028",
@@ -439,6 +524,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Tridandi Swami Srimad Bhakti Vichar Jajavar Maharaj",
+				"href": "http://scsmath.com/events/calendar_events/10_Jajavar_Maharaj.html"
+			}
 		]
 	},
 	{
@@ -455,6 +546,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Beginning of 21 days Chandan Yatra of Sri Sri Jagannathdev.",
+				"href": "http://scsmath.com/events/calendar_events/04_ChandanYatra.html"
+			}
 		]
 	},
 	{
@@ -474,6 +571,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Aksaya Tritiya: a good day to start some works.",
+				"href": "http://scsmath.com/events/calendar_events/04_ChandanYatra.html"
+			}
 		]
 	},
 	{
@@ -490,6 +593,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sripad Shankar Acharya.",
+				"href": "http://scsmath.com/events/calendar_events/04_Sankacharya.html"
+			}
 		]
 	},
 	{
@@ -538,6 +647,12 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "(Sri Ganga Puja).",
+				"href": "http://scsmath.com/events/calendar_events/04_GangaPuja.html"
+			}
 		]
 	},
 	{
@@ -554,11 +669,17 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Jahnava Devi",
+				"href": "http://scsmath.com/events/calendar_events/04_JahnavaDevi.html"
+			}
 		]
 	},
 	{
 		"id": "E036",
-		"en": "Appearance of Srila Bhakti Sudhir Goswami Maharaj.",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Sudhir Goswami Maharaj.",
 		"ru": null,
 		"basis": "lunar",
 		"masa": "Madhusudan",
@@ -568,24 +689,15 @@
 		"years": [
 			538,
 			539,
-			540
+			540,
+			541
+		],
+		"otherWordings": [
+			"Appearance of Srila Bhakti Sudhir Goswami Maharaj."
 		]
 	},
 	{
 		"id": "E037",
-		"en": "Appearance of Tridandi Swami Srimad Bhakti Sudhir Goswami Maharaj.",
-		"ru": null,
-		"basis": "lunar",
-		"masa": "Madhusudan",
-		"paksha": "Gaura",
-		"tithi": "Navami",
-		"tithiNumber": 9,
-		"years": [
-			541
-		]
-	},
-	{
-		"id": "E038",
 		"en": "Full fast until after sunset, then no grains (anukalpa).",
 		"ru": "Пост до заката, затем экадашный прасад (анукалпа).",
 		"basis": "lunar",
@@ -601,7 +713,7 @@
 		]
 	},
 	{
-		"id": "E039",
+		"id": "E038",
 		"en": "Sri Nrisimha Chaturdashi: appearance day of Sri Nrisimhadev.",
 		"ru": "Шри Нрисимха Чатурдаши: явление Шри Нрисимхадева.",
 		"basis": "lunar",
@@ -614,10 +726,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Nrisimha Chaturdashi: appearance day of Sri Nrisimhadev",
+				"href": "http://scsmath.com/events/calendar_events/05_NrsimhaChaturdasi.html"
+			}
 		]
 	},
 	{
-		"id": "E040",
+		"id": "E039",
 		"en": "Appearance of Srila Srinivas Acharya.",
 		"ru": "Паран 05:02 — 09:23.",
 		"basis": "lunar",
@@ -630,10 +748,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Srinivas Acharya",
+				"href": "http://scsmath.com/events/calendar_events/05_10_SrinivasAcharya.html"
+			}
 		]
 	},
 	{
-		"id": "E041",
+		"id": "E040",
 		"en": "Buddha Purnima: appearance day of Lord Buddha.",
 		"ru": "День явления Шрилы Шриниваса Ачарьи.",
 		"basis": "lunar",
@@ -646,10 +770,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Lord Buddha",
+				"href": "http://scsmath.com/events/calendar_events/05-Buddha_.html"
+			}
 		]
 	},
 	{
-		"id": "E042",
+		"id": "E041",
 		"en": "Disappearance of Srila Parameshvari Das Thakur.",
 		"ru": "День ухода Шрилы Парамешвари даса Тхакура.",
 		"basis": "lunar",
@@ -662,10 +792,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Parameshvari Das Thakur",
+				"href": "http://scsmath.com/events/calendar_events/05_ParameshvariThakur.html"
+			}
 		]
 	},
 	{
-		"id": "E043",
+		"id": "E042",
 		"en": "Sri Krishna's Phul Dol and Salila Bihar.",
 		"ru": "Будда Пурнима: Явление Господа Будды.",
 		"basis": "lunar",
@@ -681,7 +817,7 @@
 		]
 	},
 	{
-		"id": "E044",
+		"id": "E043",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Saranga Goswami Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Саранги Госвами Махараджа.",
 		"basis": "lunar",
@@ -694,10 +830,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Tridandi Swami Srimad Bhakti Saranga Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/05_BhaktiSarangaGoswamiMaharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E045",
+		"id": "E044",
 		"en": "Disappearance of Srila Ramananda Ray.",
 		"ru": "День ухода Шрилы Рамананды Рая.",
 		"basis": "lunar",
@@ -710,10 +852,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Ramananda Ray",
+				"href": "http://scsmath.com/events/calendar_events/05_RamanandaRay.html"
+			}
 		]
 	},
 	{
-		"id": "E046",
+		"id": "E045",
 		"en": "Disappearance of Sripad Santosh Krishna Das Adhikari Prabhu.",
 		"ru": "День ухода Шрипада Сантоша Кришнадаса Адхикари Прабху.",
 		"basis": "lunar",
@@ -729,7 +877,7 @@
 		]
 	},
 	{
-		"id": "E047",
+		"id": "E046",
 		"en": "Appearance of Srila Vrindavan Das Thakur.",
 		"ru": "День явления Шрилы Вриндавана даса Тхакура.",
 		"basis": "lunar",
@@ -742,10 +890,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Srila Vrindavan Das Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/05_VrindavanDasThakurAppearance.html"
+			}
 		]
 	},
 	{
-		"id": "E048",
+		"id": "E047",
 		"en": "Sree Chaitanya Saraswata Krishnanushilana Sangha, Dum Dum Park, Kolkata: Sri Sri Guru Gauranga Radha Madan Mohan Jiu's installation day festival.",
 		"ru": "Шри Чайтанья Сарасвата Кришнанушилана Санга, Дам Дам Парк, Калькутта: Фестиваль, посвящённый установлению Божеств Шри Шри Гуру Гауранги Радха Мадана Мохан Джиу.",
 		"basis": "lunar",
@@ -758,10 +912,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Sri Guru Gauranga Radha Madan Mohan Jiu's installation day festival.",
+				"href": "http://scsmath.com/events/calendar_events/06_Dum_Dum_Park_Installation.html"
+			}
 		]
 	},
 	{
-		"id": "E049",
+		"id": "E048",
 		"en": "Disappearance of Srila Bhakti Gaurava Giri Maharaj (Sripad Paramananda Vidyaratna Prabhu).",
 		"ru": "День ухода Шрилы Бхакти Гауравы Гири Махараджа (Шрипада Парамананды Видьяратны Прабху).",
 		"basis": "lunar",
@@ -774,10 +934,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Bhakti Gaurava Giri Maharaj",
+				"href": "http://scsmath.com/events/calendar_events/05_GauravaGiriMj-ParamanandaVidyaratna.html"
+			}
 		]
 	},
 	{
-		"id": "E050",
+		"id": "E049",
 		"en": "Appearance of Sri Ganga Mata Goswamini.",
 		"ru": "День ухода Шрилы Баладева Видьябхушана Прабху.",
 		"basis": "lunar",
@@ -790,10 +956,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sri Ganga Mata Goswamini.",
+				"href": "http://scsmath.com/events/calendar_events/06_GangaPuja_BaladevVidyabhusan.html"
+			}
 		]
 	},
 	{
-		"id": "E051",
+		"id": "E050",
 		"en": "Dashahara.",
 		"ru": "Дашахара Шри Ганга Пуджа.",
 		"basis": "lunar",
@@ -809,7 +981,7 @@
 		]
 	},
 	{
-		"id": "E052",
+		"id": "E051",
 		"en": "Disappearance of Srila Baladev Vidyabhushan Prabhu.",
 		"ru": "День явления Шрипада Бхакти Виджая Нрисимхи Махараджа",
 		"basis": "lunar",
@@ -822,10 +994,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Baladev Vidyabhushan Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/06_GangaPuja_BaladevVidyabhusan.html"
+			}
 		]
 	},
 	{
-		"id": "E053",
+		"id": "E052",
 		"en": "Sri Ganga Puja.",
 		"ru": "День явления Шри Гангаматы Госвамини.",
 		"basis": "lunar",
@@ -838,10 +1016,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Ganga Puja.",
+				"href": "http://scsmath.com/events/calendar_events/06_GangaPuja_BaladevVidyabhusan.html"
+			}
 		]
 	},
 	{
-		"id": "E054",
+		"id": "E053",
 		"en": "Grand festival of Srila Raghunath Das Goswami at Sripat Panihati.",
 		"ru": "Большой фестиваль Шрилы Рагхунатха Даса Госвами в Шрипат Панихати.",
 		"basis": "lunar",
@@ -854,10 +1038,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Grand festival of Srila Raghunath Das Goswami at Sripat Panihati.",
+				"href": "http://scsmath.com/events/calendar_events/06_PanihatiFestival.html"
+			}
 		]
 	},
 	{
-		"id": "E055",
+		"id": "E054",
 		"en": "Disappearance of Srila Mukunda Datta and Srila Sridhar Pandit.",
 		"ru": null,
 		"basis": "lunar",
@@ -870,10 +1060,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Mukunda Datta and Srila Sridhar Pandit.",
+				"href": "http://scsmath.com/events/calendar_events/05_MukundaDatta_SridharPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E056",
+		"id": "E055",
 		"en": "Snan Yatra (bathing) of Sri Jagannathdev.",
 		"ru": null,
 		"basis": "lunar",
@@ -886,10 +1082,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Snan Yatra (bathing) of Sri Jagannathdev.",
+				"href": "http://scsmath.com/events/calendar_events/06_Snan_Yatra.html"
+			}
 		]
 	},
 	{
-		"id": "E057",
+		"id": "E056",
 		"en": "Disappearance of Srila Shyamananda Prabhu and Sripad Rishabdev Das Adhikari.",
 		"ru": null,
 		"basis": "lunar",
@@ -902,10 +1104,20 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Shyamananda Prabhu",
+				"href": "http://scsmath.com/events/calendar_events/06_ShyamanandaPrabhu.html"
+			},
+			{
+				"text": "Sripad Rishabdev Das Adhikari.",
+				"href": "http://scsmath.com/events/calendar_events/06_RsabhdevPrabhu.html"
+			}
 		]
 	},
 	{
-		"id": "E058",
+		"id": "E057",
 		"en": "Disappearance of Sri Gaurahari Bhakti Sampad Prabhu.",
 		"ru": "День ухода Шри Гаурахари Бхакти Сампада Прабху.",
 		"basis": "lunar",
@@ -924,7 +1136,7 @@
 		]
 	},
 	{
-		"id": "E059",
+		"id": "E058",
 		"en": "Appearance of Srila Vakreshvar Pandit.",
 		"ru": "День явления Шрилы Вакрешвара Пандита.",
 		"basis": "lunar",
@@ -937,10 +1149,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Vakreshvar Pandit.",
+				"href": "http://scsmath.com/events/calendar_events/06_VakresvaraPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E060",
+		"id": "E059",
 		"en": "Disappearance of Sriyukta Rama Devi.",
 		"ru": "День ухода Шриюкты Рамы Деви.",
 		"basis": "lunar",
@@ -953,10 +1171,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Sriyukta Rama Devi.",
+				"href": "http://scsmath.com/events/calendar_events/06_RamaDevi.html"
+			}
 		]
 	},
 	{
-		"id": "E061",
+		"id": "E060",
 		"en": "Disappearance of Srila Gadadhar Pandit and Srila Sachchidananda Bhakti Vinod Thakur.",
 		"ru": null,
 		"basis": "lunar",
@@ -969,10 +1193,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Gadadhar Pandit and Srila Sachchidananda Bhakti Vinod Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/06_GadadharPandit-Bhaktivinod-disap.html"
+			}
 		]
 	},
 	{
-		"id": "E062",
+		"id": "E061",
 		"en": "Gundicha Marjan: cleaning at the Gundicha Temple at Sri Puri Dham, and cleaning of all Temples of the Lord.",
 		"ru": "Гундича Марджана: большая уборка в храме Гундича в Шри Пури Дхаме, уборка во всех храмах Господа.",
 		"basis": "lunar",
@@ -985,10 +1215,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Gundicha Marjan: cleaning at the Gundicha Temple at Sri Puri Dham, and cleaning of all Temples of the Lord.",
+				"href": "http://scsmath.com/events/calendar_events/06_Gundicha.html"
+			}
 		]
 	},
 	{
-		"id": "E063",
+		"id": "E062",
 		"en": "Disappearance of Srila Svarup Damodar Goswami Prabhu.",
 		"ru": "День ухода Шрилы Сварупа Дамодара Госвами.",
 		"basis": "lunar",
@@ -1001,10 +1237,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Svarup Damodar Goswami Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/06_Rathayatra.html"
+			}
 		]
 	},
 	{
-		"id": "E064",
+		"id": "E063",
 		"en": "Ratha Yatra of Sri Jagannathdev.",
 		"ru": "Ратха-ятра Шри Джаганнатхадева.",
 		"basis": "lunar",
@@ -1017,10 +1259,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Ratha Yatra of Sri Jagannathdev.",
+				"href": "http://scsmath.com/events/calendar_events/06_Rathayatra.html"
+			}
 		]
 	},
 	{
-		"id": "E065",
+		"id": "E064",
 		"en": "Hera Panchami.",
 		"ru": "Хера Панчами.",
 		"basis": "lunar",
@@ -1033,10 +1281,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Hera Panchami.",
+				"href": "http://scsmath.com/events/calendar_events/06_Hera_Panchami.html"
+			}
 		]
 	},
 	{
-		"id": "E066",
+		"id": "E065",
 		"en": "Sri Sri Laksmi Vijay in Sri Puri Dham.",
 		"ru": "Шри Шри Лакшми Виджая.",
 		"basis": "lunar",
@@ -1049,10 +1303,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Sri Laksmi Vijay",
+				"href": "http://scsmath.com/events/calendar_events/06_Hera_Panchami.html"
+			}
 		]
 	},
 	{
-		"id": "E067",
+		"id": "E066",
 		"en": "Disappearance of Sripad Ajita Krishna Brahmachari.",
 		"ru": "День ухода Шрипада Аджиты Кришны Брахмачари.",
 		"basis": "lunar",
@@ -1065,10 +1325,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Sripad Ajita Krishna Brahmachari.",
+				"href": "http://scsmath.com/events/calendar_events/06_AjitKrsnaPrabhu.html"
+			}
 		]
 	},
 	{
-		"id": "E068",
+		"id": "E067",
 		"en": "Disappearance of Sriyukta Krishnamayi Devi.",
 		"ru": null,
 		"basis": "lunar",
@@ -1084,7 +1350,7 @@
 		]
 	},
 	{
-		"id": "E069",
+		"id": "E068",
 		"en": "Disappearance of Tridandi Swami Bhakti Kamal Madhusudan Maharaj.",
 		"ru": null,
 		"basis": "lunar",
@@ -1100,7 +1366,7 @@
 		]
 	},
 	{
-		"id": "E070",
+		"id": "E069",
 		"en": "Punar Yatra of Sri Jagannathdev (Return car festival).",
 		"ru": "Пунар Ятра Шри Джаганнатхадева (фестиваль возвращения колесниц).",
 		"basis": "lunar",
@@ -1116,22 +1382,7 @@
 		]
 	},
 	{
-		"id": "E071",
-		"en": "Appearance of Srila Bhakti Bimal Avadhut Maharaj.",
-		"ru": "День ухода Шрилы Санатаны Госвами Прабху.",
-		"basis": "lunar",
-		"masa": "Vaman",
-		"paksha": "Gaura",
-		"tithi": "Purnima",
-		"tithiNumber": 15,
-		"years": [
-			538,
-			539,
-			540
-		]
-	},
-	{
-		"id": "E072",
+		"id": "E070",
 		"en": "Appearance of Srila Vyasadev.",
 		"ru": "Явление Шрилы Вьясадева.",
 		"basis": "lunar",
@@ -1144,10 +1395,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Srila Vyasadev.",
+				"href": "http://scsmath.com/events/calendar_events/07_GuruPurnima_Chaturmasya.html"
+			}
 		]
 	},
 	{
-		"id": "E073",
+		"id": "E071",
 		"en": "Appearance of Tridandi Swami Srimad Bhakti Bimal Avadhut Maharaj.",
 		"ru": "День ухода Шрилы Санатаны Госвами Прабху.",
 		"basis": "lunar",
@@ -1156,11 +1413,17 @@
 		"tithi": "Purnima",
 		"tithiNumber": 15,
 		"years": [
+			538,
+			539,
+			540,
 			541
+		],
+		"otherWordings": [
+			"Appearance of Srila Bhakti Bimal Avadhut Maharaj."
 		]
 	},
 	{
-		"id": "E074",
+		"id": "E072",
 		"en": "Beginning of Chaturmasya (when started on Purnima as followed in Sri Chaitanya Saraswat Math).",
 		"ru": "День явления Шрилы Бхакти Бимала Авадхута Махараджа.",
 		"basis": "lunar",
@@ -1173,10 +1436,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Beginning of Chaturmasya",
+				"href": "http://scsmath.com/events/calendar_events/07_GuruPurnima_Chaturmasya.html"
+			}
 		]
 	},
 	{
-		"id": "E075",
+		"id": "E073",
 		"en": "Disappearance of Srila Sanatan Goswami Prabhu.",
 		"ru": "Начало чатурмасьи (когда врата начинается в Пурниму, как принято в ШЧСМ).",
 		"basis": "lunar",
@@ -1189,10 +1458,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Sanatan Goswami Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/07_GuruPurnima_Chaturmasya.html"
+			}
 		]
 	},
 	{
-		"id": "E076",
+		"id": "E074",
 		"en": "Sri Guru Purnima.",
 		"ru": "Шри Гуру Пурнима.",
 		"basis": "lunar",
@@ -1205,10 +1480,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Guru Purnima.",
+				"href": "http://scsmath.com/events/calendar_events/07_GuruPurnima_Chaturmasya.html"
+			}
 		]
 	},
 	{
-		"id": "E077",
+		"id": "E075",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Hriday Bon Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Хридой Бон Махараджа.",
 		"basis": "lunar",
@@ -1222,10 +1503,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Tridandi Swami Srimad Bhakti Hriday Bon Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/07_BonMaharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E078",
+		"id": "E076",
 		"en": "Disappearance of Srila Gopal Bhatta Goswami Prabhu.",
 		"ru": "День ухода Шрилы Гопала Бхатты Госвами Прабху.",
 		"basis": "lunar",
@@ -1239,10 +1526,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Gopal Bhatta Goswami Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/01_GopalBhattaGoswami.html"
+			}
 		]
 	},
 	{
-		"id": "E079",
+		"id": "E077",
 		"en": "Disappearance of Srila Lokanath Goswami Prabhu.",
 		"ru": "День ухода Шрилы Локанатха Госвами Прабху.",
 		"basis": "lunar",
@@ -1256,10 +1549,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Lokanath Goswami Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/07_LokanathGoswami.html"
+			}
 		]
 	},
 	{
-		"id": "E080",
+		"id": "E078",
 		"en": "Festival in honour of the disappearance of Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
 		"ru": "Праздник в честь ухода Ом Вишнупады Парамахамсы Паривраджакачарья-варьи Аштоттара-шата-шри Шрилы Бхакти Ракшака Шридхара Дев-Госвами Махараджа.",
 		"basis": "lunar",
@@ -1273,10 +1572,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Festival in honour of the disappearance of Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/07_SrilaGuruMaharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E081",
+		"id": "E079",
 		"en": "Disappearance of Srila Vamshi Das Babaji Maharaj.",
 		"ru": "День ухода Шрилы Вамшидаса Бабаджи Махараджа.",
 		"basis": "lunar",
@@ -1290,11 +1595,17 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Vamshi Das Babaji Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/08_VamsiDasBabaji.html"
+			}
 		]
 	},
 	{
-		"id": "E082",
-		"en": "Appearance of Srila Bhakti Vijay Trivikram Maharaj.",
+		"id": "E080",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Vijay Trivikram Maharaj.",
 		"ru": "День явления Шрилы Бхакти Виджая Тривикрама Махараджа.",
 		"basis": "lunar",
 		"masa": "Sridhar",
@@ -1305,24 +1616,15 @@
 		"years": [
 			538,
 			539,
-			540
-		]
-	},
-	{
-		"id": "E083",
-		"en": "Appearance of Tridandi Swami Srimad Bhakti Vijay Trivikram Maharaj.",
-		"ru": "День явления Шрилы Бхакти Виджая Тривикрама Махараджа.",
-		"basis": "lunar",
-		"masa": "Sridhar",
-		"paksha": "Gaura",
-		"tithi": "Shashthi",
-		"tithiNumber": 6,
-		"years": [
+			540,
 			541
+		],
+		"otherWordings": [
+			"Appearance of Srila Bhakti Vijay Trivikram Maharaj."
 		]
 	},
 	{
-		"id": "E084",
+		"id": "E081",
 		"en": "Disappearance of Sripad Ananga Mohan Das Adhikari.",
 		"ru": "День ухода Шрипада Ананга Мохана даса Адхикари.",
 		"basis": "lunar",
@@ -1339,7 +1641,7 @@
 		]
 	},
 	{
-		"id": "E085",
+		"id": "E082",
 		"en": "Disappearance of Tridandi Swami Bhakti Prasun Bodhayan Maharaj.",
 		"ru": "День ухода Триданди Свами Бхакти Прасун Бодхаяна Махараджа.",
 		"basis": "lunar",
@@ -1356,7 +1658,7 @@
 		]
 	},
 	{
-		"id": "E086",
+		"id": "E083",
 		"en": "Beginning of Jhulan Yatra of Sri Sri Radha-Govinda and start of the one month festival of Sri Hari Smaran at Nabadwip, Sri Chaitanya Saraswat Math.",
 		"ru": "Начало Джхулан Ятры Шри Шри Радхи-Говинды и начало ежемесячного фестиваля Шри Хари Смараны в Навадвипе, ШЧСМ.",
 		"basis": "lunar",
@@ -1370,10 +1672,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Jhulan Yatra of Sri Sri Radha-Govinda",
+				"href": "http://scsmath.com/events/calendar_events/07_Jhulan-yatra.html"
+			}
 		]
 	},
 	{
-		"id": "E087",
+		"id": "E084",
 		"en": "Disappearance of Srila Rupa Goswami and Srila Gauri Das Pandit Goswami.",
 		"ru": null,
 		"basis": "lunar",
@@ -1387,10 +1695,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Rupa Goswami and Srila Gauri Das Pandit Goswami.",
+				"href": "http://scsmath.com/events/calendar_events/08_RupaGoswami_GauriDasPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E088",
+		"id": "E085",
 		"en": "Appearance of Sri Baladev.",
 		"ru": "Явление Шри Баладева..",
 		"basis": "lunar",
@@ -1407,10 +1721,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sri Baladev.",
+				"href": "http://scsmath.com/events/calendar_events/08_Baladeva.html"
+			}
 		]
 	},
 	{
-		"id": "E089",
+		"id": "E086",
 		"en": "End of Jhulan Yatra of Sri Sri Radha-Govinda.",
 		"ru": "Завершение Джхулан Ятры Шри Шри Радхи-Говинды.",
 		"basis": "lunar",
@@ -1427,7 +1747,19 @@
 		]
 	},
 	{
-		"id": "E090",
+		"id": "E087",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Ranjan Madhusudan Maharaj.",
+		"ru": "День явления Триданди Свами Шримад Бхакти Ранджана Мадхусудана Махараджа.",
+		"basis": "lunar",
+		"masa": "Hrishikesh",
+		"paksha": "Krishna",
+		"tithi": "Tritiya",
+		"tithiNumber": 3,
+		"years": [],
+		"manual": "Added on request (2026-12-21); not yet in a published calendar."
+	},
+	{
+		"id": "E088",
 		"en": "Disappearance of Tridandi Swami Bhakti Vilas Tapasvi Maharaj.",
 		"ru": "День ухода Триданди Свами Бхакти Виласа Тапасви Махараджа.",
 		"basis": "lunar",
@@ -1443,7 +1775,7 @@
 		]
 	},
 	{
-		"id": "E091",
+		"id": "E089",
 		"en": "Complete fast until midnight, then no grains.",
 		"ru": "Полный пост до полуночи, затем экадашный прасад.",
 		"basis": "lunar",
@@ -1459,7 +1791,7 @@
 		]
 	},
 	{
-		"id": "E092",
+		"id": "E090",
 		"en": "Sri Sri Krishna Janmashtami.",
 		"ru": "Шри Кришна Джанмаштами.",
 		"basis": "lunar",
@@ -1472,10 +1804,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Sri Krishna Janmashtami.",
+				"href": "http://scsmath.com/events/calendar_events/08_Janmastami.html"
+			}
 		]
 	},
 	{
-		"id": "E093",
+		"id": "E091",
 		"en": "Appearance of Vishva-varenya Tridandi Swami Srimad Bhaktivedanta Swami Maharaj Prabhupad.",
 		"ru": "День явления Вишва-варенья Триданди Свами Шримад Бхактиведанты Свами Махараджа Прабхупады.",
 		"basis": "lunar",
@@ -1488,10 +1826,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Vishva-varenya Tridandi Swami Srimad Bhaktivedanta Swami Maharaj Prabhupad.",
+				"href": "http://scsmath.com/events/calendar_events/11_Swami_Prabhupad.html"
+			}
 		]
 	},
 	{
-		"id": "E094",
+		"id": "E092",
 		"en": "Sri Nandotsav.",
 		"ru": "Шри Нандотсав.",
 		"basis": "lunar",
@@ -1504,10 +1848,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Nandotsav.",
+				"href": "http://scsmath.com/events/calendar_events/08_Nandotsav.html"
+			}
 		]
 	},
 	{
-		"id": "E095",
+		"id": "E093",
 		"en": "Appearance of Sri Sita Devi, the consort of Sri Advaita Prabhu.",
 		"ru": "День явления Шри Ситы Деви, супруги Шри Адвайты Прабху.",
 		"basis": "lunar",
@@ -1520,10 +1870,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Sita Devi, the consort of Sri Advaita Prabhu",
+				"href": "http://scsmath.com/events/calendar_events/09_Sita_ConsortOfAdvaitaAcharya.html"
+			}
 		]
 	},
 	{
-		"id": "E096",
+		"id": "E094",
 		"en": "Appearance of Sri Lalita Devi.",
 		"ru": "Явление Шри Лалиты Деви.",
 		"basis": "lunar",
@@ -1539,7 +1895,7 @@
 		]
 	},
 	{
-		"id": "E097",
+		"id": "E095",
 		"en": "Sri Lalita Saptami.",
 		"ru": "Шри Лалита Саптами.",
 		"basis": "lunar",
@@ -1552,10 +1908,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Lalita Saptami.",
+				"href": "http://scsmath.com/events/calendar_events/08_LalitaSaptami.html"
+			}
 		]
 	},
 	{
-		"id": "E098",
+		"id": "E096",
 		"en": "Sri Radhashtami.",
 		"ru": "Шри Радхаштами.",
 		"basis": "lunar",
@@ -1568,10 +1930,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Radhashtami.",
+				"href": "http://scsmath.com/events/calendar_events/09_Sri_Radhastami.html"
+			}
 		]
 	},
 	{
-		"id": "E099",
+		"id": "E097",
 		"en": "Srimati Radharani's appearance at noon.",
 		"ru": "Явление Шримати Радхарани в полдень.",
 		"basis": "lunar",
@@ -1590,7 +1958,7 @@
 		]
 	},
 	{
-		"id": "E100",
+		"id": "E098",
 		"en": "Vishnu-shrinkhala-yoga.",
 		"ru": null,
 		"basis": "lunar",
@@ -1600,10 +1968,11 @@
 		"tithiNumber": 11,
 		"years": [
 			541
-		]
+		],
+		"computed": "ekadashi.js (Vishnu-shrinkhala-yoga on Parshva Ekadashi)"
 	},
 	{
-		"id": "E101",
+		"id": "E099",
 		"en": "Appearance of Sri Vamanadev.",
 		"ru": "Явление Шри Ваманадева.",
 		"basis": "lunar",
@@ -1616,10 +1985,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sri Vamanadev.",
+				"href": "http://scsmath.com/events/calendar_events/09_Vamana-Jiva-appearance.html"
+			}
 		]
 	},
 	{
-		"id": "E102",
+		"id": "E100",
 		"en": "Appearance of Srila Jiva Goswami Prabhu.",
 		"ru": "День явления Шрилы Дживы Госвами Прабху.",
 		"basis": "lunar",
@@ -1632,10 +2007,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Srila Jiva Goswami Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/09_Vamana-Jiva-appearance.html"
+			}
 		]
 	},
 	{
-		"id": "E103",
+		"id": "E101",
 		"en": "Appearance of Srila Sachchidananda Bhakti Vinod Thakur.",
 		"ru": "День явления Шрилы Сат-чит-ананды Бхактивинода Тхакура.",
 		"basis": "lunar",
@@ -1648,10 +2029,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Srila Sachchidananda Bhakti Vinod Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/09_BhaktivinodThakur_app.html"
+			}
 		]
 	},
 	{
-		"id": "E104",
+		"id": "E102",
 		"en": "Disappearance of Srila Haridas Thakur.",
 		"ru": "День ухода Шрилы Харидаса Тхакура.",
 		"basis": "lunar",
@@ -1664,10 +2051,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Haridas Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/09_Haridas_Thakur-disap.html"
+			}
 		]
 	},
 	{
-		"id": "E105",
+		"id": "E103",
 		"en": "End of month-long festival at Nabadwip, Sri Chaitanya Saraswat Math.",
 		"ru": "Завершение ежемесячного фестиваля в Навадвипе.",
 		"basis": "lunar",
@@ -1686,7 +2079,7 @@
 		]
 	},
 	{
-		"id": "E106",
+		"id": "E104",
 		"en": "Vishvarup Mahotsav.",
 		"ru": "Вишварупа Махотсав.",
 		"basis": "lunar",
@@ -1699,10 +2092,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Vishvarup Mahotsav.",
+				"href": "http://scsmath.com/events/calendar_events/09_VisvarupMahotsav.html"
+			}
 		]
 	},
 	{
-		"id": "E107",
+		"id": "E105",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Vilas Tirtha Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Вилас Тиртхи Махараджа.",
 		"basis": "lunar",
@@ -1721,8 +2120,8 @@
 		]
 	},
 	{
-		"id": "E108",
-		"en": "Appearance festival of Sri Chaitanya Saraswat Math Acharya and Sevaite Srila Bhakti Nirmal Acharya Maharaj.",
+		"id": "E106",
+		"en": "Appearance festival of Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj.",
 		"ru": "День явления Севаите-Ачарьи Шри Чайтанья Сарасват Матха Шрилы Бхакти Нирмала Ачарьи Махараджа.",
 		"basis": "lunar",
 		"masa": "Padmanabha",
@@ -1732,24 +2131,21 @@
 		"years": [
 			538,
 			539,
-			540
-		]
-	},
-	{
-		"id": "E109",
-		"en": "Appearance festival of Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj.",
-		"ru": "День явления Триданди Свами Шрилы Бхакти Нирмала Ачарьи Махараджа.",
-		"basis": "lunar",
-		"masa": "Padmanabha",
-		"paksha": "Gaura",
-		"tithi": "Pratipad",
-		"tithiNumber": 1,
-		"years": [
+			540,
 			541
+		],
+		"otherWordings": [
+			"Appearance festival of Sri Chaitanya Saraswat Math Acharya and Sevaite Srila Bhakti Nirmal Acharya Maharaj."
+		],
+		"links": [
+			{
+				"text": "Tridandi Swami Srimad Bhakti Nirmal Acharya Maharaj",
+				"href": "http://scsmath.com/docs/acharya_maharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E110",
+		"id": "E107",
 		"en": "Disappearance of Sriyukta Radharani Devi Chaudurani.",
 		"ru": "День ухода Шриюкты Радхарани Деви Чаудурани.",
 		"basis": "lunar",
@@ -1765,7 +2161,7 @@
 		]
 	},
 	{
-		"id": "E111",
+		"id": "E108",
 		"en": "Disappearance of Tridandi Swami Sripad Bhakti Dayita Damodar Maharaj.",
 		"ru": "День ухода Триданди Свами Шрипада Бхакти Дайита Дамодара Махараджа.",
 		"basis": "lunar",
@@ -1781,7 +2177,7 @@
 		]
 	},
 	{
-		"id": "E112",
+		"id": "E109",
 		"en": "Appearance of Sri Madhva Acharya",
 		"ru": "День явления Шрилы Мадхвы Ачарьи.",
 		"basis": "lunar",
@@ -1797,10 +2193,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sri Madhva Acharya",
+				"href": "http://scsmath.com/events/calendar_events/10_Ramachandra-Madhvacharya.html"
+			}
 		]
 	},
 	{
-		"id": "E113",
+		"id": "E110",
 		"en": "Vijay Utsav of Sri Ramachandra.",
 		"ru": "Виджай Утсав Шри Рамачандры.",
 		"basis": "lunar",
@@ -1813,10 +2215,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Vijay Utsav of Sri Ramachandra.",
+				"href": "http://scsmath.com/events/calendar_events/10_Ramachandra-Madhvacharya.html"
+			}
 		]
 	},
 	{
-		"id": "E114",
+		"id": "E111",
 		"en": "Disappearance of Srila Raghunath Das Goswami, Srila Raghunath Bhatta Goswami, and Srila Krishnadas Kaviraj Goswami.",
 		"ru": "День ухода Шрилы Рагхунатха даса Госвами, Шрилы Рагхунатха Бхатты Госвами и Шрилы Кришнадаса Кавираджа Госвами.",
 		"basis": "lunar",
@@ -1829,10 +2237,20 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Raghunath Das Goswami, Srila Raghunath Bhatta Goswami",
+				"href": "http://scsmath.com/events/calendar_events/10_RaghunathDas-RaghunathBhatta-Disap.html"
+			},
+			{
+				"text": "Srila Krishnadas Kaviraj Goswami.",
+				"href": "http://scsmath.com/events/calendar_events/10_KrsnaDasKaviraj-disap.html"
+			}
 		]
 	},
 	{
-		"id": "E115",
+		"id": "E112",
 		"en": "Beginning of Urja Vrata, Damodar Vrata, Kartik Vrata and Niyam-seva Vrata if begun from the purnima day, as followed in Sri Chaitanya Saraswat Math.",
 		"ru": "Начало Урджа враты, Дамодар враты, Картика враты и Нияма-сева враты, если врата начата в Пурниму, как это принято в Шри Чайтанья Сарасват Матхе.",
 		"basis": "lunar",
@@ -1845,10 +2263,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Beginning of Urja Vrata, Damodar Vrata, Kartik Vrata and Niyam-seva Vrata",
+				"href": "http://scsmath.com/events/calendar_events/10_Karttik.html"
+			}
 		]
 	},
 	{
-		"id": "E116",
+		"id": "E113",
 		"en": "Disappearance of Srila Murari Gupta.",
 		"ru": "День ухода Шрилы Мурари Гупты.",
 		"basis": "lunar",
@@ -1861,10 +2285,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Murari Gupta",
+				"href": "http://scsmath.com/events/calendar_events/10_MurariGupta.html"
+			}
 		]
 	},
 	{
-		"id": "E117",
+		"id": "E114",
 		"en": "Sharadiya Rasa Yatra of Sri Krishna.",
 		"ru": "Шарадия Раса Ятра Шри Кришны.",
 		"basis": "lunar",
@@ -1880,7 +2310,7 @@
 		]
 	},
 	{
-		"id": "E118",
+		"id": "E115",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Srirup Puri Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Шрирупа Пури Махараджа.",
 		"basis": "lunar",
@@ -1896,7 +2326,7 @@
 		]
 	},
 	{
-		"id": "E119",
+		"id": "E116",
 		"en": "Disappearance of Srila Narottam Das Thakur.",
 		"ru": "День ухода Шрилы Нароттама даса Тхакура.",
 		"basis": "lunar",
@@ -1909,10 +2339,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Narottam Das Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/10_NarottamDasThakurDisapearance.html"
+			}
 		]
 	},
 	{
-		"id": "E120",
+		"id": "E117",
 		"en": "Disappearance of Srila Bhakti Vichar Jajavar Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Вичара Джаджавара Махараджа.",
 		"basis": "lunar",
@@ -1925,10 +2361,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Bhakti Vichar Jajavar Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/10_Jajavar_Maharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E121",
+		"id": "E118",
 		"en": "Bahulashtami.",
 		"ru": "Бахулаштами.",
 		"basis": "lunar",
@@ -1944,7 +2386,7 @@
 		]
 	},
 	{
-		"id": "E122",
+		"id": "E119",
 		"en": "Manifestation day of Sri Radha Kunda.",
 		"ru": "День явления Шри Радха-кунды.",
 		"basis": "lunar",
@@ -1960,7 +2402,7 @@
 		]
 	},
 	{
-		"id": "E123",
+		"id": "E120",
 		"en": "Sannyas day of Srila Bhakti Sundar Govinda Dev-Goswami Maharaj.",
 		"ru": "День санньясы Шрилы Бхакти Сундара Говинды Дев-Госвами Махараджа.",
 		"basis": "lunar",
@@ -1973,10 +2415,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Sannyas day of Srila Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/10_SrilaGovindaMjs-SannyasDay.html"
+			}
 		]
 	},
 	{
-		"id": "E124",
+		"id": "E121",
 		"en": "Appearance of Srila Virachandra Prabhu.",
 		"ru": "День явления Шрилы Вирачандры Прабху.",
 		"basis": "lunar",
@@ -1992,7 +2440,7 @@
 		]
 	},
 	{
-		"id": "E125",
+		"id": "E122",
 		"en": "Disappearance of Sripad Sakhi Charan Das Babaji Maharaj.",
 		"ru": "День ухода Шрипада Сакхичарана даса Бабаджи Махараджа.",
 		"basis": "lunar",
@@ -2008,7 +2456,7 @@
 		]
 	},
 	{
-		"id": "E126",
+		"id": "E123",
 		"en": "The grand 132nd appearance day celebration of Sri Chaitanya Saraswat Math's Founder-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
 		"ru": "Большой праздник 132-го дня явления Основателя-Президента-Ачарьи Шри Чайтанья Сарасват Матха, Шрилы Ом Вишнупады Парамахамсы Паривраджакачарья-варьи Аштоттара-шата-Шри Шрилы Бхакти Ракшака Шридхара Дев-Госвами Махараджа.",
 		"basis": "lunar",
@@ -2026,10 +2474,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "The grand {ordinal} appearance day celebration of Sri Chaitanya Saraswat Math's Founder-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya-varya Ashtottara-shata-sri Srila Bhakti Raksak Sridhar Dev-Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/10_SrilaSridharMj_VPuja.html"
+			}
 		]
 	},
 	{
-		"id": "E127",
+		"id": "E124",
 		"en": "Festival in honour of Sri Gauranga Mahaprabhu's auspicious arrival at Sripat Panihati.",
 		"ru": "Фестиваль в честь прибытия Шри Гауранги Махапрабху в Шрипат Панихати.",
 		"basis": "lunar",
@@ -2045,7 +2499,7 @@
 		]
 	},
 	{
-		"id": "E128",
+		"id": "E125",
 		"en": "Offering and placing of lamps (or candles) on Vishnu Mandirs.",
 		"ru": "Предложение светильников (или свечей) в Вишну-мандирах.",
 		"basis": "lunar",
@@ -2062,7 +2516,7 @@
 		]
 	},
 	{
-		"id": "E129",
+		"id": "E126",
 		"en": "Dipavali.",
 		"ru": "Дипавали.",
 		"basis": "lunar",
@@ -2078,7 +2532,7 @@
 		]
 	},
 	{
-		"id": "E130",
+		"id": "E127",
 		"en": "Go Puja (cow-worship) and Go Krida (the pleasure of the cows).",
 		"ru": "Го-пуджа (поклонение коровам) и Го-крида (служение коровам).",
 		"basis": "lunar",
@@ -2094,7 +2548,7 @@
 		]
 	},
 	{
-		"id": "E131",
+		"id": "E128",
 		"en": "Grand Annakut Mahotsav ('Rice Mountain Festival') at Srila Sridhar Swami Seva Ashram in Sri Govardhan and in the Temple in Sri Gupta Govardhan.",
 		"ru": null,
 		"basis": "lunar",
@@ -2110,7 +2564,7 @@
 		]
 	},
 	{
-		"id": "E132",
+		"id": "E129",
 		"en": "Sri Govardhan Puja (before 12:37 in Govardhan).",
 		"ru": null,
 		"basis": "lunar",
@@ -2128,10 +2582,16 @@
 			"Sri Govardhan Puja (before 18:16).",
 			"Sri Govardhan Puja (before 14:30).",
 			"Sri Govardhan Puja (before 18:55)."
+		],
+		"links": [
+			{
+				"text": "Sri Govardhan Puja",
+				"href": "http://scsmath.com/events/calendar_events/10_GovardhanPuja.html"
+			}
 		]
 	},
 	{
-		"id": "E133",
+		"id": "E130",
 		"en": "Bhratri Dvitiya krityam (festival where brothers and sisters honour each other).",
 		"ru": "Бхратри Двития критьям (фестиваль, во время которого братья и сёстры чествуют друг друга).",
 		"basis": "lunar",
@@ -2147,7 +2607,7 @@
 		]
 	},
 	{
-		"id": "E134",
+		"id": "E131",
 		"en": "Disappearance of Srila Vasudev Ghosh Thakur.",
 		"ru": "День ухода Шрилы Васудева Гхоша Тхакура.",
 		"basis": "lunar",
@@ -2160,10 +2620,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Vasudev Ghosh Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/11_VasudevGhosh.html"
+			}
 		]
 	},
 	{
-		"id": "E135",
+		"id": "E132",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Sarvasva Giri Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Сарвасвы Гири Махараджа.",
 		"basis": "lunar",
@@ -2179,7 +2645,7 @@
 		]
 	},
 	{
-		"id": "E136",
+		"id": "E133",
 		"en": "Disappearance festival of Vishva-varenya Tridandi Swami Srimad Bhaktivedanta Swami Maharaj Prabhupad.",
 		"ru": "Фестиваль в честь ухода Вишва-варенья Триданди Свами Шримад Бхактиведанты Свами Махараджа Прабхупады.",
 		"basis": "lunar",
@@ -2192,10 +2658,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance festival of Vishva-varenya Tridandi Swami Srimad Bhaktivedanta Swami Maharaj Prabhupad.",
+				"href": "http://scsmath.com/events/calendar_events/11_Swami_Prabhupad-disappearance.html"
+			}
 		]
 	},
 	{
-		"id": "E137",
+		"id": "E134",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Aloka Paramahamsa Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Алоки Парамахамсы Махараджа.",
 		"basis": "lunar",
@@ -2208,10 +2680,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srimad Bhakti Aloka Paramahamsa Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/04_ParamahamsaMj_BhaktiAlok.html"
+			}
 		]
 	},
 	{
-		"id": "E138",
+		"id": "E135",
 		"en": "Disappearance of Sri Gadadhar Das Goswami, Srila Dhananjay Pandit, and Srila Srinivas Acharya Prabhu.",
 		"ru": null,
 		"basis": "lunar",
@@ -2224,10 +2702,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Sri Gadadhar Das Goswami, Srila Dhananjay Pandit, and Srila Srinivas Acharya Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/11_Gopastami-Gosthastami.html"
+			}
 		]
 	},
 	{
-		"id": "E139",
+		"id": "E136",
 		"en": "Sri Gopashtami, Sri Goshthastami, Go Puja, and Go Gras-dan.",
 		"ru": null,
 		"basis": "lunar",
@@ -2243,7 +2727,7 @@
 		]
 	},
 	{
-		"id": "E140",
+		"id": "E137",
 		"en": "Appearance of Tridandi Swami Srimad Bhakti Dayita Madhav Goswami Maharaj.",
 		"ru": "День ухода Ом Вишнупада Парамахамсы Шри Шрилы Гауракишора даса Бабаджи Махараджа.",
 		"basis": "lunar",
@@ -2259,7 +2743,7 @@
 		]
 	},
 	{
-		"id": "E141",
+		"id": "E138",
 		"en": "Disappearance of Om Vishnupad Paramahamsa Sri Srila Gaura Kishor Das Babaji Maharaj.",
 		"ru": "День явления Триданди Свами Шримад Бхакти Дайита Мадхава Госвами Махараджа.",
 		"basis": "lunar",
@@ -2272,10 +2756,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Om Vishnupad Paramahamsa Sri Srila Gaura Kishor Das Babaji Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/11_Gaura_Kisora_Disappearance.html"
+			}
 		]
 	},
 	{
-		"id": "E142",
+		"id": "E139",
 		"en": "Sri Bhishma Panchaka.",
 		"ru": "Шри Бхишма Панчакам.",
 		"basis": "lunar",
@@ -2291,7 +2781,7 @@
 		]
 	},
 	{
-		"id": "E143",
+		"id": "E140",
 		"en": "Disappearance of Srila Bhugarbha Goswami and Srila Kashishvar Pandit.",
 		"ru": "День ухода Шрилы Бхугарбхи Госвами.",
 		"basis": "lunar",
@@ -2307,10 +2797,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Bhugarbha Goswami and Srila Kashishvar Pandit.",
+				"href": "http://scsmath.com/events/calendar_events/11_BhugarbhaGoswami_KashishvarPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E144",
+		"id": "E141",
 		"en": "Appearance of Srila Nimbarka Acharya.",
 		"ru": "День ухода Шрилы Сундарананды Тхакура.",
 		"basis": "lunar",
@@ -2326,7 +2822,7 @@
 		]
 	},
 	{
-		"id": "E145",
+		"id": "E142",
 		"en": "Disappearance of Srila Sundarananda Thakur.",
 		"ru": "День явления Шрилы Нимбарки Ачарьи.",
 		"basis": "lunar",
@@ -2342,7 +2838,7 @@
 		]
 	},
 	{
-		"id": "E146",
+		"id": "E143",
 		"en": "End of Chaturmasya and Niyama-seva vratas when began from Purnima (as in Sri Chaitanya Saraswat Math).",
 		"ru": "Окончание Чатурмасьи и Нияма-сева врат, если они начинались с пурнимы, как это принято в Шри Чайтанья Сарасват Матхе.",
 		"basis": "lunar",
@@ -2358,7 +2854,7 @@
 		]
 	},
 	{
-		"id": "E147",
+		"id": "E144",
 		"en": "Installation anniversary of Sri Sri Guru Gauranga Gandharva Rasa Bihari Jiu, Sri Chaitanya Saraswat Math and Mission, Sri Vrindavan.",
 		"ru": "Раса Ятра Шри Кришны.",
 		"basis": "lunar",
@@ -2371,10 +2867,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Installation anniversary of Sri Sri Guru Gauranga Gandharva Rasa Bihari Jiu, Sri Chaitanya Saraswat Math and Mission, Sri Vrindavan.",
+				"href": "http://scsmath.com/events/calendar_events/11_Vrindavan_Deities_Installation.html"
+			}
 		]
 	},
 	{
-		"id": "E148",
+		"id": "E145",
 		"en": "Rasa Yatra of Sri Krishna.",
 		"ru": "День ухода Шрилы Кашишвара Пандита (поскольку чатурдаши титхи короткий (кшая)).",
 		"basis": "lunar",
@@ -2390,7 +2892,7 @@
 		]
 	},
 	{
-		"id": "E149",
+		"id": "E146",
 		"en": "Grand festival for honouring the appearance of Sri Sri Nitai-Chaitanya Jiu at Sri Puri Dham, Sri Chaitanya Saraswat Math.",
 		"ru": "Большой фестиваль в честь явления Шри Шри Нитай-Чайтаньи Джиу в Шри Пури Дхаме, Шри Чайтанья Сарасват Матх.",
 		"basis": "lunar",
@@ -2403,10 +2905,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Grand festival for honouring the appearance of Sri Sri Nitai-Chaitanya Jiu at Sri Puri Dham, Sri Chaitanya Saraswat Math.",
+				"href": "http://scsmath.com/events/calendar_events/12_Puri_Dham_Deities.html"
+			}
 		]
 	},
 	{
-		"id": "E150",
+		"id": "E147",
 		"en": "Oran Shashthi.",
 		"ru": "Оран Шаштхи.",
 		"basis": "lunar",
@@ -2422,7 +2930,7 @@
 		]
 	},
 	{
-		"id": "E151",
+		"id": "E148",
 		"en": "Disappearance of Sriyukta Dhananjay Das Prabhu.",
 		"ru": "День ухода Шриюкты Дхананджаи даса Прабху.",
 		"basis": "lunar",
@@ -2438,7 +2946,7 @@
 		]
 	},
 	{
-		"id": "E152",
+		"id": "E149",
 		"en": "Disappearance of Srila Narahari Sarkar Thakur and Srila Kaliya Krishnadas.",
 		"ru": null,
 		"basis": "lunar",
@@ -2451,10 +2959,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Narahari Sarkar Thakur",
+				"href": "http://scsmath.com/events/calendar_events/12_NarahariSarkar.html"
+			}
 		]
 	},
 	{
-		"id": "E153",
+		"id": "E150",
 		"en": "Disappearance of Srila Saranga Thakur.",
 		"ru": "День ухода Шрилы Шаранги Тхакура.",
 		"basis": "lunar",
@@ -2467,10 +2981,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Saranga Thakur.",
+				"href": "http://scsmath.com/events/calendar_events/12_SarangaDasThakur.html"
+			}
 		]
 	},
 	{
-		"id": "E154",
+		"id": "E151",
 		"en": "Disappearance of Srila Jagabandhu Bhakti Ranjan.",
 		"ru": "День ухода Шрилы Джагабандху Бхакти Ранджана.",
 		"basis": "lunar",
@@ -2486,7 +3006,7 @@
 		]
 	},
 	{
-		"id": "E155",
+		"id": "E152",
 		"en": "Disappearance of Srila Madhusudan Das Babaji Maharaj.",
 		"ru": "День ухода Шрилы Мадхусудана даса Бабаджи Махараджа.",
 		"basis": "lunar",
@@ -2505,7 +3025,7 @@
 		]
 	},
 	{
-		"id": "E156",
+		"id": "E153",
 		"en": "Appearance of Tridandi Swami Srimad Bhakti Kamal Madhusudan Maharaj.",
 		"ru": "День явления Триданди Свами Шримад Бхакти Камала Мадхусудана Махараджа.",
 		"basis": "lunar",
@@ -2521,7 +3041,7 @@
 		]
 	},
 	{
-		"id": "E157",
+		"id": "E154",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Kusum Shraman Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Кусум Шрамана Махараджа.",
 		"basis": "lunar",
@@ -2537,7 +3057,7 @@
 		]
 	},
 	{
-		"id": "E158",
+		"id": "E155",
 		"en": "The grand 98th appearance day celebration of Sri Chaitanya Saraswat Math's Sevaite-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya Sri Srimad Bhakti Sundar Govinda Dev-Goswami Maharaj.",
 		"ru": "Большой праздник 98‑го дня явления Севаите-Президента-Ачарьи Шри Чайтанья Сарасват Матха, Ом Вишнупады Парамахамсы Паривраджакачарьи Шри Шримад Бхакти Сундара Говинды Дев-Госвами Махараджа.",
 		"basis": "lunar",
@@ -2555,12 +3075,18 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "The grand {ordinal} appearance day celebration of Sri Chaitanya Saraswat Math's Sevaite-President-Acharya, Om Vishnupad Paramahamsa Parivrajakacharya Sri Srimad Bhakti Sundar Govinda Dev-Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/12_SrilaGovindaMaharaj-VyasaPuja.html"
+			}
 		]
 	},
 	{
-		"id": "E159",
-		"en": "Festivals at the appearance place of Srila B.S.",
-		"ru": "Фестиваль в местах Явления, детства и юности Шрилы Б.С.",
+		"id": "E156",
+		"en": "Festivals at the appearance place of Srila B.S. Govinda Dev-Goswami Maharaj and his youth Pastimes place: Bamunpara and Nandan Ghat.",
+		"ru": "Фестиваль в местах Явления, детства и юности Шрилы Б.С. Говинды Дев-Госвами Махараджа: Бамунпаре и Надан Гхатe.",
 		"basis": "lunar",
 		"masa": "Narayana",
 		"paksha": "Krishna",
@@ -2571,26 +3097,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Bamunpara",
+				"href": "http://scsmath.com/events/calendar_events/12_Bamunpara.html"
+			}
 		]
 	},
 	{
-		"id": "E160",
-		"en": "Govinda Dev-Goswami Maharaj and his youth Pastimes place: Bamunpara and Nandan Ghat.",
-		"ru": "Говинды Дев-Госвами Махараджа: Бамунпаре и Надан Гхатe.",
-		"basis": "lunar",
-		"masa": "Narayana",
-		"paksha": "Krishna",
-		"tithi": "Tritiya",
-		"tithiNumber": 3,
-		"years": [
-			538,
-			539,
-			540,
-			541
-		]
-	},
-	{
-		"id": "E161",
+		"id": "E157",
 		"en": "Disappearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
 		"ru": "Фестиваль в честь ухода основателя Шри Чайтанья Матха и Шри Гаудия Матхов по всему миру, Бхагавана Шри Шрилы Бхактисиддханты Сарасвати Госвами Прабхупады.",
 		"basis": "lunar",
@@ -2603,10 +3119,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
+				"href": "http://scsmath.com/events/calendar_events/12_SaraswatiThakurs_disapp.html"
+			}
 		]
 	},
 	{
-		"id": "E162",
+		"id": "E158",
 		"en": "Disappearance of Srila Devananda Pandit and Srimad Bhakti Prakash Aranya Maharaj.",
 		"ru": null,
 		"basis": "lunar",
@@ -2619,10 +3141,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Devananda Pandit",
+				"href": "http://scsmath.com/events/calendar_events/01_DevanandaPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E163",
+		"id": "E159",
 		"en": "Disappearance of Sripad Bhakti Bhudev Shrauti Maharaj.",
 		"ru": "День ухода Шрипада Бхакти Бхудев Шраути Махараджа.",
 		"basis": "lunar",
@@ -2638,7 +3166,7 @@
 		]
 	},
 	{
-		"id": "E164",
+		"id": "E160",
 		"en": "Disappearance of Srila Mahesh Pandit and Srila Uddharan Das Thakur.",
 		"ru": null,
 		"basis": "lunar",
@@ -2651,10 +3179,20 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Mahesh Pandit",
+				"href": "https://vedabase.io/en/library/cc/adi/11/32/"
+			},
+			{
+				"text": "Srila Uddharan Das Thakur",
+				"href": "https://vedabase.io/en/library/cc/adi/11/41/"
+			}
 		]
 	},
 	{
-		"id": "E165",
+		"id": "E161",
 		"en": "Appearance of Srila Lochan Das Thakur.",
 		"ru": "День явления Шрилы Лочана даса Тхакура.",
 		"basis": "lunar",
@@ -2667,10 +3205,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Lochan Das Thakur",
+				"href": "http://scsmath.com/events/calendar_events/01_LochanDasThakur.html"
+			}
 		]
 	},
 	{
-		"id": "E166",
+		"id": "E162",
 		"en": "Disappearance of Srila Jagadish Pandit.",
 		"ru": "День ухода Шрилы Джагадиша Пандита.",
 		"basis": "lunar",
@@ -2683,10 +3227,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Jagadish Pandit",
+				"href": "https://vedabase.io/en/library/cc/adi/11/30/"
+			}
 		]
 	},
 	{
-		"id": "E167",
+		"id": "E163",
 		"en": "Disappearance of Srila Jiva Goswami Prabhu.",
 		"ru": "День ухода Шрилы Дживы Госвами Прабху.",
 		"basis": "lunar",
@@ -2699,10 +3249,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Jiva Goswami Prabhu",
+				"href": "http://scsmath.com/events/calendar_events/01_JivaGoswami.html"
+			}
 		]
 	},
 	{
-		"id": "E168",
+		"id": "E164",
 		"en": "Appearance of Srila Jagadish Pandit.",
 		"ru": "День явления Шрилы Джагадиша Пандита.",
 		"basis": "lunar",
@@ -2715,10 +3271,16 @@
 			539,
 			540,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Jagadish Pandit.",
+				"href": "http://scsmath.com/events/calendar_events/01_JagadishPandit.html"
+			}
 		]
 	},
 	{
-		"id": "E169",
+		"id": "E165",
 		"en": "Disappearance of Sripad Bhakti Sharan Vaisnava Maharaj.",
 		"ru": "День ухода Шрипада Бхакти Шарана Вайшнава Махараджа.",
 		"basis": "lunar",
@@ -2734,7 +3296,7 @@
 		]
 	},
 	{
-		"id": "E170",
+		"id": "E166",
 		"en": "Pushyabhisheka Yatra of Sri Krishna.",
 		"ru": "Пушьябхишека Ятра Шри Кришны.",
 		"basis": "lunar",
@@ -2750,7 +3312,7 @@
 		]
 	},
 	{
-		"id": "E171",
+		"id": "E167",
 		"en": "Appearance of Srila Gopal Bhatta Goswami Prabhu.",
 		"ru": "День явления Шрилы Гопала Бхатты Госвами Прабху.",
 		"basis": "lunar",
@@ -2762,10 +3324,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Gopal Bhatta Goswami Prabhu",
+				"href": "http://scsmath.com/events/calendar_events/01_GopalBhattaGoswami.html"
+			}
 		]
 	},
 	{
-		"id": "E172",
+		"id": "E168",
 		"en": "Disappearance of Srila Ramachandra Kaviraj.",
 		"ru": "День ухода Шрилы Рамачандры Кавираджа.",
 		"basis": "lunar",
@@ -2777,10 +3345,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Ramachandra Kaviraj",
+				"href": "https://vedabase.io/en/library/cc/adi/11/51/"
+			}
 		]
 	},
 	{
-		"id": "E173",
+		"id": "E169",
 		"en": "Disappearance of Sripad Yadavendu Bhakti Chandan.",
 		"ru": "День ухода Шрипада Ядавенду Бхакти Чандана.",
 		"basis": "lunar",
@@ -2792,10 +3366,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Sripad Yadavendu Bhakti Chandan.",
+				"href": "http://scsmath.com/events/calendar_events/01_YadavenduBhaktiChandan.html"
+			}
 		]
 	},
 	{
-		"id": "E174",
+		"id": "E170",
 		"en": "Disappearance of Srila Jayadev Goswami.",
 		"ru": "День ухода Шрилы Джаядева Госвами.",
 		"basis": "lunar",
@@ -2807,10 +3387,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Jayadev Goswami",
+				"href": "http://scsmath.com/events/calendar_events/01_JayadevGoswami.html"
+			}
 		]
 	},
 	{
-		"id": "E175",
+		"id": "E171",
 		"en": "Disappearance of Srila Lochan Das Thakur.",
 		"ru": "День ухода Шрилы Лочана даса Тхакура.",
 		"basis": "lunar",
@@ -2822,10 +3408,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Lochan Das Thakur",
+				"href": "http://scsmath.com/events/calendar_events/01_LochanDasThakur.html"
+			}
 		]
 	},
 	{
-		"id": "E176",
+		"id": "E172",
 		"en": "Disappearance of Sri Haripada Chaudhuri Das Adhikari.",
 		"ru": "День ухода Шри Харипада Чаудхури даса Адхикари.",
 		"basis": "lunar",
@@ -2840,7 +3432,7 @@
 		]
 	},
 	{
-		"id": "E177",
+		"id": "E173",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Gaurava Vaikhanas Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Гаурава Вайканаса Махараджа.",
 		"basis": "lunar",
@@ -2855,7 +3447,7 @@
 		]
 	},
 	{
-		"id": "E178",
+		"id": "E174",
 		"en": "Disappearance of Tridandi Swami Srimad Bhakti Sharan Shanta Maharaj.",
 		"ru": "День ухода Триданди Свами Шримад Бхакти Шарана Шанты Махараджа.",
 		"basis": "lunar",
@@ -2870,8 +3462,8 @@
 		]
 	},
 	{
-		"id": "E179",
-		"en": "Appearance of Srila Bhakti Pavan Janardan Maharaj.",
+		"id": "E175",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Pavan Janardan Maharaj.",
 		"ru": "День явления Шрилы Бхакти Павана Джанардана Махараджа.",
 		"basis": "lunar",
 		"masa": "Madhava",
@@ -2881,24 +3473,21 @@
 		"years": [
 			538,
 			539,
-			540
-		]
-	},
-	{
-		"id": "E180",
-		"en": "Appearance of Tridandi Swami Srimad Bhakti Pavan Janardan Maharaj.",
-		"ru": "День явления Шрилы Бхакти Павана Джанардана Махараджа.",
-		"basis": "lunar",
-		"masa": "Madhava",
-		"paksha": "Gaura",
-		"tithi": "Chaturthi",
-		"tithiNumber": 4,
-		"years": [
+			540,
 			541
+		],
+		"otherWordings": [
+			"Appearance of Srila Bhakti Pavan Janardan Maharaj."
+		],
+		"links": [
+			{
+				"text": "Appearance of Tridandi Swami Srimad Bhakti Pavan Janardan Maharaj.",
+				"href": "https://sevaashram.net/category/janardan-maharaj/"
+			}
 		]
 	},
 	{
-		"id": "E181",
+		"id": "E176",
 		"en": "Appearance day of Sri Vishnu Priya Devi.",
 		"ru": null,
 		"basis": "lunar",
@@ -2913,7 +3502,7 @@
 		]
 	},
 	{
-		"id": "E182",
+		"id": "E177",
 		"en": "Appearance of Srila Pundarik Vidyanidhi, Srila Raghunath Das Goswami, and Srila Raghunandan Thakur.",
 		"ru": null,
 		"basis": "lunar",
@@ -2925,10 +3514,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Raghunath Das Goswami",
+				"href": "http://scsmath.com/events/calendar_events/10_RaghunathDas.html"
+			}
 		]
 	},
 	{
-		"id": "E183",
+		"id": "E178",
 		"en": "Disappearance of Srila Visvanath Chakravarti Thakur, Tridandi Swami Srimad Bhakti Viveka Bharati Maharaj, and Tridandi Swami Srimad Bhakti Svarup Parvat Maharaj.",
 		"ru": null,
 		"basis": "lunar",
@@ -2940,10 +3535,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Tridandi Swami Srimad Bhakti Svarup Parvat Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/02_ParvatMaharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E184",
+		"id": "E179",
 		"en": "Sri Krishna Vasanta Panchami.",
 		"ru": null,
 		"basis": "lunar",
@@ -2955,10 +3556,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Krishna Vasanta Panchami.",
+				"href": "http://scsmath.com/events/calendar_events/02_VasantaPanchami.html"
+			}
 		]
 	},
 	{
-		"id": "E185",
+		"id": "E180",
 		"en": "Sri Saraswati Puja.",
 		"ru": null,
 		"basis": "lunar",
@@ -2973,7 +3580,7 @@
 		]
 	},
 	{
-		"id": "E186",
+		"id": "E181",
 		"en": "Appearance of Mahavishnu Avatar, Sri Advaita Acharya.",
 		"ru": "Явление Аватара Маха-Вишну, Шри Адвайты Ачарьи (поскольку саптами титхи короткий (кшая)).",
 		"basis": "lunar",
@@ -2991,10 +3598,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Mahavishnu Avatar, Sri Advaita Acharya.",
+				"href": "http://scsmath.com/events/calendar_events/01_AdvaitaAcharya.html"
+			}
 		]
 	},
 	{
-		"id": "E187",
+		"id": "E182",
 		"en": "Disappearance of Sripad Virendra Krishna Prabhu.",
 		"ru": "День ухода Шрипада Вирендры Кришны Прабху.",
 		"basis": "lunar",
@@ -3009,7 +3622,7 @@
 		]
 	},
 	{
-		"id": "E188",
+		"id": "E183",
 		"en": "Disappearance of Srila Madhva Acharya.",
 		"ru": "День ухода Шрилы Мадхвы Ачарьи.",
 		"basis": "lunar",
@@ -3021,10 +3634,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Madhva Acharya.",
+				"href": "http://scsmath.com/events/calendar_events/02_Madhvacharya.html"
+			}
 		]
 	},
 	{
-		"id": "E189",
+		"id": "E184",
 		"en": "Disappearance of Srila Ramanuja Acharya.",
 		"ru": "День ухода Шрипада Рамануджи Ачарьи.",
 		"basis": "lunar",
@@ -3036,10 +3655,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Srila Ramanuja Acharya.",
+				"href": "http://scsmath.com/events/calendar_events/03_Ramanujacharya.html"
+			}
 		]
 	},
 	{
-		"id": "E190",
+		"id": "E185",
 		"en": "Appearance of Lord Varaha.",
 		"ru": "День явления Господа Варахадева.",
 		"basis": "lunar",
@@ -3051,10 +3676,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Lord Varaha.",
+				"href": "http://scsmath.com/events/calendar_events/02_VarahaDvadasi.html"
+			}
 		]
 	},
 	{
-		"id": "E191",
+		"id": "E186",
 		"en": "Varaha Dvadashi.",
 		"ru": "Вараха Двадаши.",
 		"basis": "lunar",
@@ -3066,10 +3697,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Varaha Dvadashi.",
+				"href": "http://scsmath.com/events/calendar_events/02_VarahaDvadasi.html"
+			}
 		]
 	},
 	{
-		"id": "E192",
+		"id": "E187",
 		"en": "Appearance of Sri Nityananda Prabhu.",
 		"ru": "Явление Шри Нитьянанды Прабху.",
 		"basis": "lunar",
@@ -3084,10 +3721,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Appearance of Sri Nityananda Prabhu.",
+				"href": "http://scsmath.com/events/calendar_events/02_NityanandasAppearance.html"
+			}
 		]
 	},
 	{
-		"id": "E193",
+		"id": "E188",
 		"en": "Grand festival and installation anniversary of Sri Sri Guru Gaura Nityananda Jiu at Sree Chaitanya Saraswata Krishnanushilana Sangha, Ekachakra Dham.",
 		"ru": "Большой фестиваль в честь годовщины установления Шри Шри Гуру Гауры Нитьянанды Джиу в Шри Чайтанья Сарасвата Кришнанушилана Санге в Экачакра Дхаме.",
 		"basis": "lunar",
@@ -3102,7 +3745,7 @@
 		]
 	},
 	{
-		"id": "E194",
+		"id": "E189",
 		"en": "Appearance of Srila Narottam Das Thakur.",
 		"ru": null,
 		"basis": "lunar",
@@ -3114,10 +3757,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Srila Narottam Das Thakur",
+				"href": "http://scsmath.com/events/calendar_events/02_NarottamThakurApp.html"
+			}
 		]
 	},
 	{
-		"id": "E195",
+		"id": "E190",
 		"en": "Sri Krishna's Madhurotsav.",
 		"ru": null,
 		"basis": "lunar",
@@ -3132,7 +3781,7 @@
 		]
 	},
 	{
-		"id": "E196",
+		"id": "E191",
 		"en": "Disappearance of Tridandi Swami Sripad Bhakti Premik Siddhanti Maharaj.",
 		"ru": "День ухода Триданди Свами Шрипада Бхакти Премика Сиддханти Махараджа.",
 		"basis": "lunar",
@@ -3143,10 +3792,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sripad Bhakti Premik Siddhanti Maharaj",
+				"href": "http://scsmath.com/events/calendar_events/02_SiddhantiMjDisapp.html"
+			}
 		]
 	},
 	{
-		"id": "E197",
+		"id": "E192",
 		"en": "Anniversary festival of the installation of Sri Gupta Govardhan Sri Mandir, Sri Govinda Kunda, Nabadwip.",
 		"ru": "Годовщина установления Шри Гупта Говардхана, Шри Мандира, Шри Говинда Кунды в Навадвипе.",
 		"basis": "lunar",
@@ -3157,10 +3812,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Anniversary festival of the installation of Sri Gupta Govardhan Sri Mandir, Sri Govinda Kunda, Nabadwip",
+				"href": "http://scsmath.com/events/calendar_events/02_SaraswatiThakurs-app.html"
+			}
 		]
 	},
 	{
-		"id": "E198",
+		"id": "E193",
 		"en": "Disappearance of Srila Purushottam Thakur.",
 		"ru": "День ухода Шрилы Пурушоттама Тхакура.",
 		"basis": "lunar",
@@ -3174,7 +3835,7 @@
 		]
 	},
 	{
-		"id": "E199",
+		"id": "E194",
 		"en": "The 154th divine appearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
 		"ru": "153-й благословенный праздник явления основателя Шри Чайтанья Матха и всех мировых Гаудия Матхов, Бхагавана Шри Шрилы Бхактисиддханты Сарасвати Госвами Прабхупады.",
 		"basis": "lunar",
@@ -3190,10 +3851,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "The {ordinal} divine appearance festival of the founder of the Sri Chaitanya Math and worldwide Sri Gaudiya Maths, Bhagavan Sri Srila Bhakti Siddhanta Saraswati Goswami Prabhupad.",
+				"href": "http://scsmath.com/events/calendar_events/02_SaraswatiThakurs-app.html"
+			}
 		]
 	},
 	{
-		"id": "E200",
+		"id": "E195",
 		"en": "Appearance of Tridandi Swami Srimad Bhakti Saranga Goswami Maharaj.",
 		"ru": "День явления Триданди Свами Шримад Бхакти Саранги Госвами Махараджа.",
 		"basis": "lunar",
@@ -3204,10 +3871,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Tridandi Swami Srimad Bhakti Saranga Goswami Maharaj.",
+				"href": "http://scsmath.com/events/calendar_events/05_BhaktiSarangaGoswamiMaharaj.html"
+			}
 		]
 	},
 	{
-		"id": "E201",
+		"id": "E196",
 		"en": "Disappearance of Sripad Krishna Govinda Das Adhikari.",
 		"ru": "День ухода Шрипада Кришны Говинды даса Адхикари.",
 		"basis": "lunar",
@@ -3221,7 +3894,7 @@
 		]
 	},
 	{
-		"id": "E202",
+		"id": "E197",
 		"en": "Disappearance of Sripad Yudhamanyu Prabhu Seva Vikram.",
 		"ru": "День ухода Шрипада Юдхаманью Прабху Сева Викрама.",
 		"basis": "lunar",
@@ -3235,7 +3908,7 @@
 		]
 	},
 	{
-		"id": "E203",
+		"id": "E198",
 		"en": "Sri Sri Shivaratri (optional fast).",
 		"ru": "Шри Шиваратри (пост по желанию).",
 		"basis": "lunar",
@@ -3246,10 +3919,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Sri Shivaratri",
+				"href": "http://scsmath.com/events/calendar_events/03_Siva.html"
+			}
 		]
 	},
 	{
-		"id": "E204",
+		"id": "E199",
 		"en": "Anniversary festival of the installation of Sri Sadashiva Gangadhar, Sri Govinda Kunda, Nabadwip.",
 		"ru": "Годовщина установления Шри Садашивы Гангадхара, Шри Говинда Кунда, Навадвип.",
 		"basis": "lunar",
@@ -3260,10 +3939,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "installation of Sri Sadashiva Gangadhar, Sri Govinda Kunda, Nabadwip.",
+				"href": "http://scsmath.com/events/calendar_events/03_Siva-Installation.html"
+			}
 		]
 	},
 	{
-		"id": "E205",
+		"id": "E200",
 		"en": "Disappearance of Vaishnava Sarvabhauma Srila Jagannath Das Babaji Maharaj, Srila Rasikananda Dev Goswami, and Tridandi Swami Srimad Bhakti Dayita Madhav Maharaj.",
 		"ru": null,
 		"basis": "lunar",
@@ -3280,8 +3965,8 @@
 		]
 	},
 	{
-		"id": "E206",
-		"en": "Appearance of Srila Bhakti Kusum Ashram Maharaj.",
+		"id": "E201",
+		"en": "Appearance of Tridandi Swami Srimad Bhakti Kusum Ashram Maharaj.",
 		"ru": "День явления Шрилы Бхакти Кусум Ашрама Махараджа.",
 		"basis": "lunar",
 		"masa": "Govinda",
@@ -3291,10 +3976,13 @@
 		"years": [
 			539,
 			541
+		],
+		"otherWordings": [
+			"Appearance of Srila Bhakti Kusum Ashram Maharaj."
 		]
 	},
 	{
-		"id": "E207",
+		"id": "E202",
 		"en": "Sri Sri Guru Gauranga Gandharva Radha Ramanasundar Jiu installation anniversary festival, at Sree Chaitanya Saraswata Krishnanushilana Sangha, Kaikhali, Kolkata.",
 		"ru": "Фестиваль, посвящённый годовщине установления Божеств Шри Шри Гуру Гауранги Радха Раманасундар Джиу в Шри Чайтанья Сарасвата Кришнанушилана Санге, Кайкали, Калькутта.",
 		"basis": "lunar",
@@ -3305,10 +3993,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Sri Guru Gauranga Gandharva Radha Ramanasundar Jiu installation anniversary festival, at Sree Chaitanya Saraswata Krishnanushilana Sangha, Kaikhali, Kolkata.",
+				"href": "http://scsmath.com/events/calendar_events/02_Kaikhali_Deities_Installation.html"
+			}
 		]
 	},
 	{
-		"id": "E208",
+		"id": "E203",
 		"en": "Appearance of Srila Purushottam Thakur.",
 		"ru": "День явления Шрилы Пурушоттама Тхакура.",
 		"basis": "lunar",
@@ -3322,7 +4016,7 @@
 		]
 	},
 	{
-		"id": "E209",
+		"id": "E204",
 		"en": "Disappearance of Sripad Tulasidas Das Adhikari Prabhu.",
 		"ru": "День ухода Шрипада Туласидаса Даса Адхикари Прабху.",
 		"basis": "lunar",
@@ -3336,7 +4030,7 @@
 		]
 	},
 	{
-		"id": "E210",
+		"id": "E205",
 		"en": "Disappearance of Sriyukta Tarangini Devi.",
 		"ru": null,
 		"basis": "lunar",
@@ -3353,7 +4047,7 @@
 		]
 	},
 	{
-		"id": "E211",
+		"id": "E206",
 		"en": "Adhivas festival of Sri Nabadwip Dham Parikrama.",
 		"ru": "Адхивас Шри Навадвип Дхам Парикрамы.",
 		"basis": "lunar",
@@ -3364,10 +4058,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Nabadwip Dham Parikrama.",
+				"href": "http://scsmath.com/events/calendar_events/03_NabadwipDhamParikrama.html"
+			}
 		]
 	},
 	{
-		"id": "E212",
+		"id": "E207",
 		"en": "Beginning of annual seven day festival.",
 		"ru": "Начало ежегодного семидневного фестиваля.",
 		"basis": "lunar",
@@ -3381,7 +4081,7 @@
 		]
 	},
 	{
-		"id": "E213",
+		"id": "E208",
 		"en": "Parikrama of Sri Ishodyan, Sri Yoga Pith (Sriman Mahaprabhu's appearance place), Srivas Angan, Sri Nrisimha Mandir, Sri Advaita Bhavan, Murari Gupta Bhavan, Sri Chaitanya Math, the Temple of Sri Sri Gandharvika-Giridhari and Sriman Mahaprabhu surrounded by the Acharyas of the four Vaishnava sampradayas, Srila Prabhupad's Samadhi Mandir, Srila Gaura Kishor Das Babaji Maharaj's Samadhi, Sri Kazi Samadhi, Sharadanga Sri Jagannath Mandir, Sridhar Angan, and Sri Antardwip.",
 		"ru": "Парикрама Шри Ишодьяна, Шри Йогапитха (места явления Шримана Махапрабху), Шривас Ангана, Шри Нрисимха Мандира, Шри Адвайта Бхавана, Мурари Гупта Бхавана, Шри Чайтанья Матха, храма Шри Шри Гандхарвика-Гиридхари и Шримана Махапрабху, а также ачарьев четырёх вайшнавских сампрадай, самадхи-мандира Шрилы Прабхупады, самадхи Шрилы Гауракишора даса Бабаджи Махараджа, самадхи Шри Чханда Кази, Шараданга Шри Джаганнатха Мандира, Шридхар Ангана, Шри Симантадвипа, Шри Рудрадвипа и Шри Антардвипа.",
 		"basis": "lunar",
@@ -3395,7 +4095,7 @@
 		]
 	},
 	{
-		"id": "E214",
+		"id": "E209",
 		"en": "Sri Nabadwip Dham Parikrama begins.",
 		"ru": "Начало Шри Навадвип Дхамa Парикрамы.",
 		"basis": "lunar",
@@ -3406,10 +4106,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Nabadwip Dham Parikrama",
+				"href": "http://scsmath.com/events/calendar_events/03_NabadwipDhamParikrama.html"
+			}
 		]
 	},
 	{
-		"id": "E215",
+		"id": "E210",
 		"en": "Disappearance of Sripad Madhavendra Puri.",
 		"ru": "День ухода Шрилы Мадхавендры Пури.",
 		"basis": "lunar",
@@ -3420,10 +4126,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Disappearance of Sripad Madhavendra Puri.",
+				"href": "http://scsmath.com/events/calendar_events/03_MadhavendraPuri.html"
+			}
 		]
 	},
 	{
-		"id": "E216",
+		"id": "E211",
 		"en": "Parikrama of Praudha Maya, Vriddha Shiva, Sri Vishnu Priya's Deity of Sri Gauranga, Sri Jagannath Das Babaji Maharaj's Samadhi Mandir, Sri Koladwip, and other places.",
 		"ru": "Парикрама храма Праудха Майи, Вриддха Шивы, Божества Шри Гауранги, установленного Шри Вишнуприей, Самадхи Мандира Шри Джаганнатха даса Бабаджи Махараджа, Шри Коладвипа и других святых мест.",
 		"basis": "lunar",
@@ -3437,7 +4149,7 @@
 		]
 	},
 	{
-		"id": "E217",
+		"id": "E212",
 		"en": "Parikrama of Sri Godrumadwip and Madhyadwip, Sri Surabhi Kunj, Suvarna Bihar Math, Sri Nrisimha Palli, Sri Harihara Ksetra, and other places.",
 		"ru": "Парикрама Шри Годрумадвипа и Мадхьядвипа, Шри Сурабхи Кунджа, Суварнабихар Матха, Шри Нрисимха Палли, Шри Харихара Кшетры и других святых мест.",
 		"basis": "lunar",
@@ -3451,7 +4163,7 @@
 		]
 	},
 	{
-		"id": "E218",
+		"id": "E213",
 		"en": "Adhivas observance ceremony of the appearance of Sri Gauranga.",
 		"ru": "Адхивас явления Шри Гауранги.",
 		"basis": "lunar",
@@ -3465,7 +4177,7 @@
 		]
 	},
 	{
-		"id": "E219",
+		"id": "E214",
 		"en": "Parikrama of Sri Koladwip, Sri Ritudwip, Sri Jahnudwip, Sri Modadrumadwip, Old Sri Sri Gaura-Gadadhar Mandir, Vidya Nagar Sarvabhauma Gaudiya Math, Srila Vrindavan Das Thakur's appearance place, and the Deity served by Sri Saranga Murari and Vasudev Datta Thakur.",
 		"ru": "Парикрама Шри Коладвипа, Шри Ритудвипа, Шри Джахнудвипа, Шри Модадрумадвипа, старого Шри Шри Гаура-Гададхар Мандира, Видьянагар Сарвабхаума Гаудия Матха, места явления Шрилы Вриндавана даса Тхакура и Божеств Шри Саранга Мурари и Васудева Датты Тхакура.",
 		"basis": "lunar",
@@ -3479,7 +4191,7 @@
 		]
 	},
 	{
-		"id": "E220",
+		"id": "E215",
 		"en": "Divine appearance of Sri Gauranga.",
 		"ru": null,
 		"basis": "lunar",
@@ -3493,10 +4205,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Divine appearance of Sri Gauranga.",
+				"href": "http://scsmath.com/events/calendar_events/03_Gaura-Purnima.html"
+			}
 		]
 	},
 	{
-		"id": "E221",
+		"id": "E216",
 		"en": "End of year 541 Gaurabda.",
 		"ru": null,
 		"basis": "lunar",
@@ -3515,7 +4233,7 @@
 		]
 	},
 	{
-		"id": "E222",
+		"id": "E217",
 		"en": "Grand festival at Sri Chaitanya Saraswat Math.",
 		"ru": null,
 		"basis": "lunar",
@@ -3529,7 +4247,7 @@
 		]
 	},
 	{
-		"id": "E223",
+		"id": "E218",
 		"en": "Special offering of worship and arati.",
 		"ru": null,
 		"basis": "lunar",
@@ -3543,7 +4261,7 @@
 		]
 	},
 	{
-		"id": "E224",
+		"id": "E219",
 		"en": "Sri Chaitanya-charitamrita reading and mahasankirtan.",
 		"ru": null,
 		"basis": "lunar",
@@ -3557,7 +4275,7 @@
 		]
 	},
 	{
-		"id": "E225",
+		"id": "E220",
 		"en": "Sri Gaura Purnima.",
 		"ru": null,
 		"basis": "lunar",
@@ -3568,10 +4286,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Gaura Purnima.",
+				"href": "http://scsmath.com/events/calendar_events/03_Gaura-Purnima.html"
+			}
 		]
 	},
 	{
-		"id": "E226",
+		"id": "E221",
 		"en": "Sri Gauravirbhava Paurnamasi.",
 		"ru": null,
 		"basis": "lunar",
@@ -3582,10 +4306,16 @@
 		"years": [
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sri Gauravirbhava Paurnamasi.",
+				"href": "http://scsmath.com/events/calendar_events/03_Gaura-Purnima.html"
+			}
 		]
 	},
 	{
-		"id": "E227",
+		"id": "E222",
 		"en": "Vasantotsav and Dol Yatra of Sri Sri Radha-Govinda.",
 		"ru": null,
 		"basis": "lunar",
@@ -3599,7 +4329,7 @@
 		]
 	},
 	{
-		"id": "E228",
+		"id": "E223",
 		"en": "Christmas Day.",
 		"ru": "Рождество.",
 		"basis": "gregorian",
@@ -3611,10 +4341,11 @@
 		"years": [
 			538,
 			539
-		]
+		],
+		"retired": "Removed from the SCSMath calendar from 2025 (not in Gaurabda 540, 541)."
 	},
 	{
-		"id": "E229",
+		"id": "E224",
 		"en": "New Year's Day.",
 		"ru": "Новый год.",
 		"basis": "gregorian",
@@ -3626,10 +4357,11 @@
 		"years": [
 			538,
 			539
-		]
+		],
+		"retired": "Removed from the SCSMath calendar from 2025 (not in Gaurabda 540, 541)."
 	},
 	{
-		"id": "E230",
+		"id": "E225",
 		"en": "Remembrance of Sriman Mahaprabhu's sannyas-lila.",
 		"ru": "Памятование о санньяса-лиле Шримана Махапрабху.",
 		"basis": "solar",
@@ -3643,10 +4375,16 @@
 			538,
 			539,
 			541
+		],
+		"links": [
+			{
+				"text": "Sriman Mahaprabhu's sannyas-lila",
+				"href": "http://scsmath.com/events/calendar_events/01_Mahaprabhu_Sannyaslila.html"
+			}
 		]
 	},
 	{
-		"id": "E231",
+		"id": "E226",
 		"en": "Sriman Mahaprabhu leaves Nabadwip in the night to go to Katwa to take sannyas (Makar Sankranti, the day on which Mahaprabhu departs from his home to take the vows of sannyasa, is calculated annually based on the solar calendar).",
 		"ru": "Шриман Махапрабху ночью покидает Навадвип и отправляется в Катву, чтобы принять санньясу (День, в который Махапрабху покидает дом, чтобы принять санньясу — макара-санкранти — вычисляется каждый год по солнечному календарю).",
 		"basis": "solar",
@@ -3663,6 +4401,12 @@
 		],
 		"otherWordings": [
 			"Sriman Mahaprabhu leaves Nabadwip in the night to go to Katwa to take sannyas."
+		],
+		"links": [
+			{
+				"text": "Sriman Mahaprabhu leaves Nabadwip in the night to go to Katwa to take sannyas",
+				"href": "http://scsmath.com/events/calendar_events/01_Mahaprabhu_LeavesForSannyas.html"
+			}
 		]
 	}
 ]

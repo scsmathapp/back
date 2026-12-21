@@ -106,6 +106,13 @@ function fillTemplate(ev, date) {
 	return ev.template.replace('{ordinal}', ordinal(n)).replace('{n}', String(n));
 }
 
+/** Links of an event, with a template's number filled in the linked text. */
+function fillLinks(ev, date) {
+	if (!ev.template) return ev.links;
+	const n = ev.countBase.n + (+date.slice(0, 4) - ev.countBase.year);
+	return ev.links.map((l) => ({ ...l, text: l.text.replace('{ordinal}', ordinal(n)).replace('{n}', String(n)) }));
+}
+
 /**
  * Events falling in [fromISO, toISO] (inclusive), sorted by date.
  * The date is the same for every city (Nabadwip date), so no place argument is needed.
@@ -121,7 +128,7 @@ export function computeFestivals(fromISO, toISO, opts = {}) {
 			const iso = addDays(date, d);
 			if (iso < fromISO || iso > toISO) continue;
 			out.push({ date: iso, id: ev.id, en: fillTemplate(ev, iso), ru: ev.ru, basis: ev.basis,
-				...(ev.notes ? { notes: ev.notes } : {}), ...(d ? { day: d + 1 } : {}), ...extra });
+				...(ev.notes ? { notes: ev.notes } : {}), ...(ev.links ? { links: fillLinks(ev, iso) } : {}), ...(d ? { day: d + 1 } : {}), ...extra });
 		}
 	};
 	const lunarDates = (ev) => (table.get(`${ev.masa}|${ev.paksha}|${ev.tithiNumber}`) || []);
@@ -136,6 +143,7 @@ export function computeFestivals(fromISO, toISO, opts = {}) {
 		return nabEkadashis.filter((e) => e.name === what).map((e) => e.fastDate);
 	};
 	for (const ev of EVENTS) {
+		if (ev.retired || ev.computed) continue; // no longer published / produced by another module
 		const rule = ANCHORED_RULES.find((r) => r.match.test(ev.en));
 		if (rule) {
 			for (const d of anchorDates(rule.anchor)) push(ev, addDays(d, rule.offset), { anchoredTo: rule.anchor, offset: rule.offset });

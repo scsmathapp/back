@@ -1,0 +1,37 @@
+{
+	"source": "Wording of the computed parts of a calendar line, as on the scsmath.com 'Gaudiya Festival Dates' page for Gaurabda 541 (2026-27) and its list of updates. {city} = 'Nabadwip' for the main calendar.",
+	"linkBase": "http://scsmath.com/events/calendar_events/",
+	"ekadashi": {
+		"fast": "{name} Ekadashi. Fast (in {city}).",
+		"fastKshaya": "{name} Ekadashi. Fast today (in {city}), because ekadashi was short (kshaya)",
+		"noFastViddha": "No fast today in {city} (because of dashami viddha at dawn).",
+		"noFastMahadvadashi": "No fast today (because next day is mahadvadashi).",
+		"mahadvadashiFast": "{type} Mahadvadashi. Fast (in {city}).",
+		"vishnuShrinkhalaFast": "Fast (in {city}). Vishnu-shrinkhala-yoga.",
+		"parana": "Paran between {start} and {end} (in {city}).",
+		"paranaWorship": "Paran after worshipping Lord {deity} and between {start} and {end} (in {city}).",
+		"paranaWorshipDeities": { "Varaha Dvadashi": "Varahadev", "Vamana Dvadashi": "Vamanadev" },
+		"notes": [
+			"6 June 2026 update: 'in Nabadwip' added to the dashami-viddha line (10 July 2026). The 18 January 2027 line on the same page still lacks it.",
+			"28 July 2026 update: the Vishnu-shrinkhala Ekadashi line (22 September 2026) no longer says 'Fast for Vamanadev appearance'; Vamanadev's appearance is on the next day (Dvadashi), with the parana.",
+			"In a Mahadvadashi or Vishnu-shrinkhala year the Ekadashi name is not printed (2026: Pavitraropani, Parshva)."
+		]
+	},
+	"festivalParana": {
+		"Gaura Purnima": "Sri Gaura Purnima paran between {start} and {end} a.m. (in {city}).",
+		"Nrisimha Chaturdashi": "Sri Nrisimha Chaturdashi paran between {start} and {end} a.m. (in {city}).",
+		"Janmashtami": "Sri Janmashtami paran between {start} and {end} a.m. (in {city})."
+	},
+	"kshayaNote": "(This day due to kshaya).",
+	"kshayaNoteHistory": "31 August 2026 update: '(due to kshaya)' replaced by '(This day due to kshaya)'.",
+	"purushottam": {
+		"heading": "Purushottam (the extra month - {start} to {end} inclusive)",
+		"link": { "text": "the extra month", "href": "http://scsmath.com/docs/articles/PurusottamExtraMonth.html" },
+		"note": "30 April 2026 update: the dates of the Purushottam month were added to its heading (2026: 17 May to 15 June inclusive)."
+	},
+	"sankrantiNote": "(Makar Sankranti, the day on which Mahaprabhu departs from his home to take the vows of sannyasa, is calculated annually based on the solar calendar).",
+	"yearEnd": {
+		"provisional": "N.B. The following are expected dates, and can only be confirmed close to Sri Gaura-purnima {year}:",
+		"nextCalendar": "Kindly note that the next 'Gaudiya Festival Dates' published from Sri Chaitanya Saraswat Math will only be available around Sri Gaura-Purnima, {year}."
+	}
+}
